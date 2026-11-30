@@ -51,6 +51,32 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-or:inclusionai/ling-3.2-air",
+  "modelId": "or:inclusionai/ling-3.2-air",
+  "title": "Ling 3.2 Air listed",
+  "provider": "InclusionAI",
+  "providerKey": "inclusionai",
+  "released": "2026-11-25",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "ling",
+  "tags": [
+   "Open Weights",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/inclusionai/ling-3.2-air",
+  "access": "Open",
+  "type": "Reasoning",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:upstage/solar-pro-4-contributor",
   "modelId": "or:upstage/solar-pro-4-contributor",
   "title": "Solar Pro 4 Contributor listed",
@@ -11950,6 +11976,30 @@
   "summary": "Skyfall 36B v2 is an enhanced iteration of Mistral Small 2501, specifically fine-tuned for improved creativity, nuanced writing, role-playing, and coherent storytelling.",
   "highlights": [],
   "sourceUrl": "https://openrouter.ai/thedrummer/skyfall-36b-v2",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
+  "id": "feed-hf:BlinkDL/rwkv7-g1",
+  "modelId": "hf:BlinkDL/rwkv7-g1",
+  "title": "rwkv7-g1 listed",
+  "provider": "Blinkdl",
+  "providerKey": "blinkdl",
+  "released": "2025-03-07",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "rwkv7",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "These are BASE models (pretrained with web/code/synthetic + instruction/chat/reasoning data), suitable for post-training and fine-tuning (check https://huggingface.co/spaces/Jellyfish042/UncheatableEval to see their performance at language modeling). More info & Gradio demo: https://rwkv.com/ Recommended GUI (for fast batch generation, similar to https://huggingface.co/spaces/BlinkDL/RWKV-Gradio-3): https://github.com/BlinkDL/Albatross/blob/main/faster3a2607/app4b.py Search \"RWKV Chat\" in play store / app store for our local inference app",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/BlinkDL/rwkv7-g1",
   "access": "Open",
   "type": "General",
   "benchmarkCount": 0
