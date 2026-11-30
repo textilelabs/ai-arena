@@ -85,7 +85,7 @@
   "monogram": "IN",
   "color": "#45d362",
   "blurb": "Models tracked from InclusionAI.",
-  "modelCount": 19,
+  "modelCount": 20,
   "latestRelease": "2026-11-26",
   "latestModel": "LingSante 3.1 Air VL"
  },
@@ -558,6 +558,16 @@
   "modelCount": 1,
   "latestRelease": "2026-09-23",
   "latestModel": "JEV-9B"
+ },
+ {
+  "key": "blinkdl",
+  "name": "Blinkdl",
+  "monogram": "BL",
+  "color": "#add345",
+  "blurb": "Models tracked from Blinkdl.",
+  "modelCount": 1,
+  "latestRelease": "2025-03-07",
+  "latestModel": "rwkv7-g1"
  },
  {
   "key": "ccore",
