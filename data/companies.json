@@ -25,9 +25,9 @@
   "monogram": "G",
   "color": "#4285f4",
   "blurb": "Google DeepMind — the Gemini model line.",
-  "modelCount": 36,
-  "latestRelease": "2026-11-18",
-  "latestModel": "Gemini 4 Neon"
+  "modelCount": 39,
+  "latestRelease": "2026-11-30",
+  "latestModel": "Gemini Carbon Latest"
  },
  {
   "key": "deepseek",
