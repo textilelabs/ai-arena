@@ -25,7 +25,7 @@
   "monogram": "G",
   "color": "#4285f4",
   "blurb": "Google DeepMind — the Gemini model line.",
-  "modelCount": 39,
+  "modelCount": 40,
   "latestRelease": "2026-11-30",
   "latestModel": "Gemini Carbon Latest"
  },
@@ -60,6 +60,16 @@
   "latestModel": "Claude Fable 5.2"
  },
  {
+  "key": "zhipu",
+  "name": "Zhipu AI",
+  "monogram": "Z",
+  "color": "#3b5bdb",
+  "blurb": "Chinese lab behind the GLM model family.",
+  "modelCount": 23,
+  "latestRelease": "2026-12-02",
+  "latestModel": "GLM 5.4"
+ },
+ {
   "key": "meta",
   "name": "Meta",
   "monogram": "M",
@@ -68,16 +78,6 @@
   "modelCount": 22,
   "latestRelease": "2026-11-09",
   "latestModel": "Muse Ember"
- },
- {
-  "key": "zhipu",
-  "name": "Zhipu AI",
-  "monogram": "Z",
-  "color": "#3b5bdb",
-  "blurb": "Chinese lab behind the GLM model family.",
-  "modelCount": 22,
-  "latestRelease": "2026-11-02",
-  "latestModel": "GLM 5.3 FlashX Legal"
  },
  {
   "key": "inclusionai",
@@ -140,6 +140,16 @@
   "latestModel": "Grok 4.7"
  },
  {
+  "key": "amazon",
+  "name": "Amazon",
+  "monogram": "AZ",
+  "color": "#ff9900",
+  "blurb": "Amazon — Nova foundation models.",
+  "modelCount": 9,
+  "latestRelease": "2026-12-01",
+  "latestModel": "Amazon Ergo"
+ },
+ {
   "key": "minimax",
   "name": "MiniMax",
   "monogram": "X",
@@ -148,16 +158,6 @@
   "modelCount": 9,
   "latestRelease": "2026-10-19",
   "latestModel": "MiniMax M3.1 Flash"
- },
- {
-  "key": "amazon",
-  "name": "Amazon",
-  "monogram": "AZ",
-  "color": "#ff9900",
-  "blurb": "Amazon — Nova foundation models.",
-  "modelCount": 8,
-  "latestRelease": "2026-10-02",
-  "latestModel": "ALoDLM-8B"
  },
  {
   "key": "cohere",

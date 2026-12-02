@@ -1,5 +1,56 @@
 [
  {
+  "id": "feed-or:z-ai/glm-5.4",
+  "modelId": "or:z-ai/glm-5.4",
+  "title": "GLM 5.4 listed",
+  "provider": "Zhipu AI",
+  "providerKey": "zhipu",
+  "released": "2026-12-02",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "glm",
+  "tags": [
+   "Open Weights",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
+  "access": "Open",
+  "type": "Reasoning",
+  "benchmarkCount": 0
+ },
+ {
+  "id": "feed-or:amazon/ergo-1.0",
+  "modelId": "or:amazon/ergo-1.0",
+  "title": "Amazon Ergo listed",
+  "provider": "Amazon",
+  "providerKey": "amazon",
+  "released": "2026-12-01",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "amazon",
+  "tags": [
+   "Open Weights",
+   "Long Context"
+  ],
+  "summary": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/amazon/ergo-1.0",
+  "access": "Open",
+  "type": "Reasoning",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:~google/gemini-carbon-latest",
   "modelId": "or:~google/gemini-carbon-latest",
   "title": "Gemini Carbon Latest listed",
@@ -2208,6 +2259,30 @@
   "highlights": [],
   "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
   "access": "Closed",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
+  "id": "feed-hf:google/cellgemma-e4b",
+  "modelId": "hf:google/cellgemma-e4b",
+  "title": "cellgemma-e4b listed",
+  "provider": "Google",
+  "providerKey": "google",
+  "released": "2026-09-27",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "cellgemma",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "CellGemma is a lightweight, open model built by Google DeepMind on the Gemma 4 E4B architecture, fine-tuned for predicting cellular responses to perturbations. CellGemma is designed to process baseline gene expression together with perturbational information. CellGemma is a non-conversational model. It uses the Gemma 4 E4B architecture and extends the base tokenizer vocabulary with human protein-coding gene symbols. It was pre-trained on non-perturbation single-cell RNA-seq data from scBaseCount, HCA, and CellxGene on tasks such as cell type annotation, then fine-tuned on 10 public perturbation datasets spanning small-molecule treatments, single and combinatorial CRISPR perturbations, cytokines, and clinical studies.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/google/cellgemma-e4b",
+  "access": "Open",
   "type": "General",
   "benchmarkCount": 0
  },
