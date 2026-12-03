@@ -85,9 +85,9 @@
   "monogram": "IN",
   "color": "#45d362",
   "blurb": "Models tracked from InclusionAI.",
-  "modelCount": 20,
-  "latestRelease": "2026-11-26",
-  "latestModel": "LingSante 3.1 Air VL"
+  "modelCount": 21,
+  "latestRelease": "2026-12-01",
+  "latestModel": "Qwen3.8-27B-UBTree"
  },
  {
   "key": "tencent",
@@ -370,6 +370,16 @@
   "latestModel": "needle3"
  },
  {
+  "key": "ccore",
+  "name": "Ccore",
+  "monogram": "CC",
+  "color": "#b2d345",
+  "blurb": "Models tracked from Ccore.",
+  "modelCount": 2,
+  "latestRelease": "2026-11-29",
+  "latestModel": "Inkling-2-Mini-3D-Coder"
+ },
+ {
   "key": "edge0",
   "name": "Edge0",
   "monogram": "ED",
@@ -568,16 +578,6 @@
   "modelCount": 1,
   "latestRelease": "2025-03-07",
   "latestModel": "rwkv7-g1"
- },
- {
-  "key": "ccore",
-  "name": "Ccore",
-  "monogram": "CC",
-  "color": "#b2d345",
-  "blurb": "Models tracked from Ccore.",
-  "modelCount": 1,
-  "latestRelease": "2026-11-01",
-  "latestModel": "Qwen3.5-4B-GLB-3D-Coder"
  },
  {
   "key": "cognitivecomputations",
