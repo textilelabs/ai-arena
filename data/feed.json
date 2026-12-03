@@ -51,6 +51,30 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-hf:inclusionAI/Qwen3.8-27B-UBTree",
+  "modelId": "hf:inclusionAI/Qwen3.8-27B-UBTree",
+  "title": "Qwen3.8-27B-UBTree listed",
+  "provider": "InclusionAI",
+  "providerKey": "inclusionai",
+  "released": "2026-12-01",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "qwen3",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "Qwen3.8-27B-UBTree-B16 accelerates Qwen3.8-27B with a five-layer parallel draft network and a trainable bigram selector. The draft produces candidate tokens, the selector connects them into a tree, and Qwen3.8-27B checks the proposed continuations. Load this checkpoint together with its target model, which supplies the tokenizer, token embeddings, and language-model head. The draft alone does not provide a text-generation service. This model card covers text inference. UBTree uses unigram predictions to propose tokens and bigram scores to choose",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:~google/gemini-carbon-latest",
   "modelId": "or:~google/gemini-carbon-latest",
   "title": "Gemini Carbon Latest listed",
@@ -151,6 +175,30 @@
   "highlights": [],
   "sourceUrl": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
   "access": "Closed",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
+  "id": "feed-hf:ccore/Inkling-2-Mini-3D-Coder",
+  "modelId": "hf:ccore/Inkling-2-Mini-3D-Coder",
+  "title": "Inkling-2-Mini-3D-Coder listed",
+  "provider": "Ccore",
+  "providerKey": "ccore",
+  "released": "2026-11-29",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": "Intelligence Ceiling: lightweight/utility model hard-capped at the lowest established flagship score (77.2). Lifted only with verified non-imputed SWE-bench ≥ 70 AND HLE ≥ 40.",
+  "floorReason": null,
+  "family": "inkling",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "Inkling 2 Mini-3D-Coder generates interactive Three.js scenes with roughly 34–86% fewer output tokens in my tests. The LoRA used 34.7% fewer tokens on average across 19 scenes, and the strongest result I saw used 86.8% fewer. Give it a scene description and it writes a standalone HTML file you can open in a browser and explore. Base model I started this experiment because Thinking Machines Lab offered free LoRA fine-tuning for Inkling 2 Mini on Tinker. It gave me a chance to revisit a question from my earlier 4B experiments. Thanks to the Thinking Machines Lab team for making this possible. Tinker model tiers",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder",
+  "access": "Open",
   "type": "General",
   "benchmarkCount": 0
  },
