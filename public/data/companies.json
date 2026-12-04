@@ -130,6 +130,16 @@
   "latestModel": "Seed 2.1 Turbo"
  },
  {
+  "key": "minimax",
+  "name": "MiniMax",
+  "monogram": "X",
+  "color": "#e64980",
+  "blurb": "Chinese lab behind the MiniMax-01 and M-series models.",
+  "modelCount": 10,
+  "latestRelease": "2026-12-03",
+  "latestModel": "MiniMax M4"
+ },
+ {
   "key": "xai",
   "name": "xAI",
   "monogram": "X",
@@ -148,16 +158,6 @@
   "modelCount": 9,
   "latestRelease": "2026-12-01",
   "latestModel": "Amazon Ergo"
- },
- {
-  "key": "minimax",
-  "name": "MiniMax",
-  "monogram": "X",
-  "color": "#e64980",
-  "blurb": "Chinese lab behind the MiniMax-01 and M-series models.",
-  "modelCount": 9,
-  "latestRelease": "2026-10-19",
-  "latestModel": "MiniMax M3.1 Flash"
  },
  {
   "key": "cohere",
