@@ -1309,6 +1309,32 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-or:openai/gpt-5.6-cyber",
+  "modelId": "or:openai/gpt-5.6-cyber",
+  "title": "GPT-5.6 Cyber listed",
+  "provider": "OpenAI",
+  "providerKey": "openai",
+  "released": "2026-10-29",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "gpt",
+  "tags": [
+   "Proprietary",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/openai/gpt-5.6-cyber",
+  "access": "Closed",
+  "type": "Reasoning",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:particle-ai/particle-1",
   "modelId": "or:particle-ai/particle-1",
   "title": "Particle-1 listed",
