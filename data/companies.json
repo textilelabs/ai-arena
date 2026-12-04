@@ -5,9 +5,9 @@
   "monogram": "Q",
   "color": "#ff6a00",
   "blurb": "Alibaba's Qwen open-weight model series.",
-  "modelCount": 60,
-  "latestRelease": "2026-11-16",
-  "latestModel": "Qwen4 Max"
+  "modelCount": 61,
+  "latestRelease": "2026-12-04",
+  "latestModel": "Qwen4 35B A3B"
  },
  {
   "key": "openai",
