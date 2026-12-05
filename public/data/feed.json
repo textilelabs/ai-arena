@@ -26,6 +26,30 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-hf:strata-engine/Qwen4-35B-A3B-Strata",
+  "modelId": "hf:strata-engine/Qwen4-35B-A3B-Strata",
+  "title": "Qwen4-35B-A3B-Strata listed",
+  "provider": "Strata Engine",
+  "providerKey": "strata-engine",
+  "released": "2026-12-04",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "qwen4",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "Qwen4-35B-A3B is a free, open AI model from the Qwen team at Alibaba. It has 35 billion parameters, but for each word it writes it only uses a small part of itself, about 3 billion. Strata builds on that. It keeps the parts in use on your graphics card and the rest in your computer's memory or on your drive. That is how a model this size runs well on an ordinary gaming PC or a Mac. 1. Install Strata. Download the app for Windows, Linux or Mac. It needs no account. 2. Choose Qwen4-35B-A3B and the pack that fits your computer (see below).",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:stealth/tinsel-alpha",
   "modelId": "or:stealth/tinsel-alpha",
   "title": "Tinsel Alpha listed",

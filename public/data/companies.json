@@ -780,6 +780,16 @@
   "latestModel": "ricursiveAI/Ripple-65B-Preview"
  },
  {
+  "key": "strata-engine",
+  "name": "Strata Engine",
+  "monogram": "ST",
+  "color": "#45d35d",
+  "blurb": "Models tracked from Strata Engine.",
+  "modelCount": 1,
+  "latestRelease": "2026-12-04",
+  "latestModel": "Qwen4-35B-A3B-Strata"
+ },
+ {
   "key": "tngtech",
   "name": "Tngtech",
   "monogram": "TN",
