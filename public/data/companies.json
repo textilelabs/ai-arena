@@ -220,6 +220,16 @@
   "latestModel": "Sonar Pro Search"
  },
  {
+  "key": "stealth",
+  "name": "Stealth",
+  "monogram": "ST",
+  "color": "#45c3d3",
+  "blurb": "Models tracked from Stealth.",
+  "modelCount": 5,
+  "latestRelease": "2026-12-04",
+  "latestModel": "Tinsel Alpha"
+ },
+ {
   "key": "upstage",
   "name": "Upstage",
   "monogram": "UP",
@@ -258,16 +268,6 @@
   "modelCount": 4,
   "latestRelease": "2026-09-11",
   "latestModel": "Fugu Max"
- },
- {
-  "key": "stealth",
-  "name": "Stealth",
-  "monogram": "ST",
-  "color": "#45c3d3",
-  "blurb": "Models tracked from Stealth.",
-  "modelCount": 4,
-  "latestRelease": "2026-11-03",
-  "latestModel": "Crouton Alpha"
  },
  {
   "key": "thedrummer",
