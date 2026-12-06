@@ -583,6 +583,30 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-hf:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+  "modelId": "hf:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+  "title": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB listed",
+  "provider": "NVIDIA",
+  "providerKey": "nvidia",
+  "released": "2026-11-18",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "nvidia",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "NVIDIA Nemotron™ is a family of open models with open weights, training data, and recipes, delivering leading efficiency and accuracy for building specialized AI agents. NVIDIA-Nemotron-3.5-Bolt-E2B-2GB is a small language model (SLM) further post-trained from Gemma-4-E2B-it by NVIDIA. Nemotron-3.5-Bolt-E2B carries forward Gemma’s strong conversational capabilities and further improves multi-turn tool use, instruction following, and input grounding for fast local voice/device assistants, interactive personas, and embedded/edge interfaces. Designed for low-memory, low-TTFT operation, the model allows agents to respond quickly while preserving headroom for applications or adjacent model pipelines.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-hf:tencent/Hy4-flash-base",
   "modelId": "hf:tencent/Hy4-flash-base",
   "title": "Hy4-flash-base ships",

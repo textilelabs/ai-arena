@@ -105,9 +105,9 @@
   "monogram": "NV",
   "color": "#d39845",
   "blurb": "Models tracked from NVIDIA.",
-  "modelCount": 13,
-  "latestRelease": "2026-11-11",
-  "latestModel": "Qwen3.5-4B-Qwen3.8-27B-Draft"
+  "modelCount": 14,
+  "latestRelease": "2026-11-18",
+  "latestModel": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
  },
  {
   "key": "moonshot",
