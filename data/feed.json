@@ -432,6 +432,30 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-hf:facebook/MobileLLM-R2-2.5B",
+  "modelId": "hf:facebook/MobileLLM-R2-2.5B",
+  "title": "MobileLLM-R2-2.5B listed",
+  "provider": "Meta",
+  "providerKey": "meta",
+  "released": "2026-11-22",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "mobilellm",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "MobileLLM-R2-2.5B — Meta release listed on the HuggingFace Hub. Awaiting published benchmark results.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/facebook/MobileLLM-R2-2.5B",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:radixark/daisyrose-27b",
   "modelId": "or:radixark/daisyrose-27b",
   "title": "DaisyRose 27B ships",
