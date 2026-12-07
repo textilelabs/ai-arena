@@ -60,6 +60,16 @@
   "latestModel": "Claude Fable 5.2"
  },
  {
+  "key": "meta",
+  "name": "Meta",
+  "monogram": "M",
+  "color": "#0668e1",
+  "blurb": "Meta AI — open-weight Llama foundation models.",
+  "modelCount": 23,
+  "latestRelease": "2026-11-22",
+  "latestModel": "MobileLLM-R2-2.5B"
+ },
+ {
   "key": "zhipu",
   "name": "Zhipu AI",
   "monogram": "Z",
@@ -68,16 +78,6 @@
   "modelCount": 23,
   "latestRelease": "2026-12-02",
   "latestModel": "GLM 5.4"
- },
- {
-  "key": "meta",
-  "name": "Meta",
-  "monogram": "M",
-  "color": "#0668e1",
-  "blurb": "Meta AI — open-weight Llama foundation models.",
-  "modelCount": 22,
-  "latestRelease": "2026-11-09",
-  "latestModel": "Muse Ember"
  },
  {
   "key": "inclusionai",
