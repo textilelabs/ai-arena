@@ -25,9 +25,9 @@
   "monogram": "G",
   "color": "#4285f4",
   "blurb": "Google DeepMind — the Gemini model line.",
-  "modelCount": 40,
-  "latestRelease": "2026-11-30",
-  "latestModel": "Gemini Carbon Latest"
+  "modelCount": 41,
+  "latestRelease": "2026-12-08",
+  "latestModel": "Nano Banana 3"
  },
  {
   "key": "deepseek",
@@ -490,6 +490,16 @@
   "latestModel": "Ternary Bonsai 2 9B"
  },
  {
+  "key": "radixark",
+  "name": "Radixark",
+  "monogram": "RA",
+  "color": "#6645d3",
+  "blurb": "Models tracked from Radixark.",
+  "modelCount": 2,
+  "latestRelease": "2026-12-03",
+  "latestModel": "Qwen4-35B-A3B-Dflash2"
+ },
+ {
   "key": "rekaai",
   "name": "Rekaai",
   "monogram": "RE",
@@ -738,16 +748,6 @@
   "modelCount": 1,
   "latestRelease": "2026-08-24",
   "latestModel": "phonellm-alpha-1"
- },
- {
-  "key": "radixark",
-  "name": "Radixark",
-  "monogram": "RA",
-  "color": "#6645d3",
-  "blurb": "Models tracked from Radixark.",
-  "modelCount": 1,
-  "latestRelease": "2026-11-21",
-  "latestModel": "DaisyRose 27B"
  },
  {
   "key": "recursivesi",
