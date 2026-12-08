@@ -1,5 +1,30 @@
 [
  {
+  "id": "feed-or:google/gemini-nano-banana-3",
+  "modelId": "or:google/gemini-nano-banana-3",
+  "title": "Nano Banana 3 listed",
+  "provider": "Google",
+  "providerKey": "google",
+  "released": "2026-12-08",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": "Intelligence Ceiling: lightweight/utility model hard-capped at the lowest established flagship score (77.2). Lifted only with verified non-imputed SWE-bench ≥ 70 AND HLE ≥ 40.",
+  "floorReason": null,
+  "family": "nano",
+  "tags": [
+   "Proprietary",
+   "Multimodal"
+  ],
+  "summary": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3",
+  "access": "Closed",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:qwen/qwen4-35b-a3b",
   "modelId": "or:qwen/qwen4-35b-a3b",
   "title": "Qwen4 35B A3B listed",
@@ -99,6 +124,30 @@
   "sourceUrl": "https://openrouter.ai/minimax/minimax-m4",
   "access": "Closed",
   "type": "Reasoning",
+  "benchmarkCount": 0
+ },
+ {
+  "id": "feed-hf:RadixArk/Qwen4-35B-A3B-Dflash2",
+  "modelId": "hf:RadixArk/Qwen4-35B-A3B-Dflash2",
+  "title": "Qwen4-35B-A3B-Dflash2 listed",
+  "provider": "Radixark",
+  "providerKey": "radixark",
+  "released": "2026-12-03",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "qwen4",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "A DFlash2 draft for Qwen4-35B-A3B that proposes tokens in parallel for verification by the target model in SGLang. This repository provides the BF16 checkpoint and its configuration. Serving also requires the target model, which provides the embedding, output head, tokenizer, and chat template. The evaluations below used a 40,960-token serving context. They do not establish acceptance quality at the full configured context length. AL is the number of output tokens divided by the number of verification steps, summed over all calls of a dataset. The pooled row applies the same ratio to all 2,430 calls.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2",
+  "access": "Open",
+  "type": "General",
   "benchmarkCount": 0
  },
  {
