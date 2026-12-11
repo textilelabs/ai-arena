@@ -4561,6 +4561,61 @@
   }
  },
  {
+  "id": "hf:nvidia/Nemotron-Cascade-14B-Thinking",
+  "name": "Nemotron-Cascade-14B-Thinking",
+  "provider": "NVIDIA",
+  "providerKey": "nvidia",
+  "family": "nemotron",
+  "generation": null,
+  "country": null,
+  "type": "Reasoning",
+  "access": "Open",
+  "released": "2025-12-08",
+  "cutoff": null,
+  "parameters": null,
+  "contextWindow": null,
+  "contextTokens": null,
+  "pricing": null,
+  "multimodal": false,
+  "reasoning": true,
+  "description": "We're excited to introduce Nemotron-Cascade-14B-Thinking, a powerful general-purpose model trained through sequential and domain-wise reinforcement learning. Nemotron-Cascade-14B-Thinking is post-trained from the Qwen3-14B Base model, and it achieves best-in-class performance across a wide range of benchmarks. Different from Nemotron-Cascade-8B, Nemotron-Cascade-14B-Thinking is designed exclusively for the thinking mode. The training pipeline for Nemotron-Cascade begins with a multi-stage SFT phase to equip the model with foundational skills. Subsequently, Cascade RL is applied across multiple domains to further enhance the model’s performance in these areas.",
+  "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Cascade-14B-Thinking",
+  "benchmarks": {
+   "mmlu_pro": 77,
+   "gpqa_diamond": 69.6,
+   "aime": 89.7,
+   "swe_bench": 43.1
+  },
+  "benchmarkSources": {
+   "mmlu_pro": "vendor",
+   "gpqa_diamond": "vendor",
+   "aime": "vendor",
+   "swe_bench": "vendor"
+  },
+  "normalized": {
+   "swe_bench": 45.36842105263158,
+   "hle": null,
+   "gpqa_diamond": 73.26315789473684,
+   "livecode_bench": null,
+   "aime": 89.7,
+   "mmlu_pro": 83.69565217391305,
+   "humaneval": null,
+   "math500": null
+  },
+  "benchmarkCount": 4,
+  "measuredScore": 69,
+  "ultimateScore": 59.1,
+  "scoreStatus": "measured",
+  "imputationReason": null,
+  "ceilingReason": null,
+  "tags": [
+   "Open Weights"
+  ],
+  "source": "huggingface-hub",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
+  "tier": "general"
+ },
+ {
   "id": "or:qwen/qwen3-235b-a22b-2507",
   "name": "Qwen3 235B A22B Instruct 2507",
   "provider": "Alibaba / Qwen",
@@ -8200,7 +8255,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -8390,7 +8445,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -8444,7 +8499,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -8498,7 +8553,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -8552,7 +8607,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -8598,7 +8653,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -8644,7 +8699,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Amazon-FMR/Ergo",
   "tier": "general"
  },
@@ -8737,7 +8792,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -8782,7 +8837,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -9064,7 +9119,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "thedrummer/cydonia-24b-v4.1",
   "tier": "general"
  },
@@ -9118,7 +9173,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -9172,7 +9227,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -9408,7 +9463,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
   "tier": "general"
  },
@@ -9455,7 +9510,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "mistralai/Devstral-2-123B-Instruct-2512",
   "tier": "general"
  },
@@ -9613,7 +9668,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -9658,7 +9713,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -9752,7 +9807,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "baidu/ERNIE-4.5-VL-424B-A47B-PT",
   "tier": "general"
  },
@@ -9799,7 +9854,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "baidu/ERNIE-5.5-Flash-Preview",
   "tier": "general"
  },
@@ -10995,7 +11050,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "zai-org/GLM-4.5",
   "tier": "general"
  },
@@ -11042,7 +11097,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "zai-org/GLM-4.5V",
   "tier": "general"
  },
@@ -11089,7 +11144,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "zai-org/GLM-4.6",
   "tier": "general"
  },
@@ -11136,7 +11191,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "zai-org/GLM-4.6V",
   "tier": "general"
  },
@@ -11277,7 +11332,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "zai-org/GLM-5.3-Flash",
   "tier": "general"
  },
@@ -12296,6 +12351,54 @@
   "tier": "general"
  },
  {
+  "id": "or:openai/gpt-6.3-astra",
+  "name": "GPT-6.3 Astra",
+  "provider": "OpenAI",
+  "providerKey": "openai",
+  "family": "gpt",
+  "generation": null,
+  "country": null,
+  "type": "General",
+  "access": "Closed",
+  "released": "2026-12-11",
+  "cutoff": null,
+  "parameters": null,
+  "contextWindow": "1050K tokens",
+  "contextTokens": 1050000,
+  "pricing": "$8.00/$40.00 per 1M tokens",
+  "multimodal": true,
+  "reasoning": false,
+  "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+  "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
+  "benchmarks": {},
+  "benchmarkSources": {},
+  "normalized": {
+   "swe_bench": null,
+   "hle": null,
+   "gpqa_diamond": null,
+   "livecode_bench": null,
+   "aime": null,
+   "mmlu_pro": null,
+   "humaneval": null,
+   "math500": null
+  },
+  "benchmarkCount": 0,
+  "measuredScore": null,
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "tags": [
+   "Proprietary",
+   "Multimodal",
+   "Long Context"
+  ],
+  "source": "openrouter",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
+  "hfRef": null,
+  "tier": "general"
+ },
+ {
   "id": "or:openai/gpt-oss-120b",
   "name": "gpt-oss-120b",
   "provider": "OpenAI",
@@ -12337,7 +12440,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "openai/gpt-oss-120b",
   "tier": "general"
  },
@@ -12383,7 +12486,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "openai/gpt-oss-20b",
   "tier": "general"
  },
@@ -12429,7 +12532,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "openai/gpt-oss-safeguard-20b",
   "tier": "general"
  },
@@ -12530,7 +12633,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -12620,7 +12723,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "ibm-granite/granite-4.2-8b",
   "tier": "general"
  },
@@ -12769,7 +12872,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -12814,7 +12917,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -12994,7 +13097,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -13039,7 +13142,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -13084,7 +13187,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -13129,7 +13232,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -13317,7 +13420,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -13500,7 +13603,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -13545,7 +13648,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "moonshotai/Kimi-K2-Instruct",
   "tier": "general"
  },
@@ -13592,7 +13695,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "moonshotai/Kimi-K2-Instruct-0905",
   "tier": "general"
  },
@@ -13883,7 +13986,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "LiquidAI/LFM2.5-24B-A2B",
   "tier": "general"
  },
@@ -13929,7 +14032,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -13974,7 +14077,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -14162,7 +14265,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "inclusionAI/Ling-3.2-air",
   "tier": "general"
  },
@@ -14210,7 +14313,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "inclusionAI/Ling-3.2-flash",
   "tier": "general"
  },
@@ -14256,7 +14359,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -14439,7 +14542,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -14484,7 +14587,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -14530,7 +14633,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "inclusionAI/LingSante-3.1-air-VL",
   "tier": "general"
  },
@@ -14576,7 +14679,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -14621,7 +14724,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Sao10K/L3.1-70B-Euryale-v2.2",
   "tier": "general"
  },
@@ -14667,7 +14770,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Sao10K/L3.3-70B-Euryale-v2.3",
   "tier": "general"
  },
@@ -14862,7 +14965,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -14954,7 +15057,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "anthracite-org/magnum-v4-72b",
   "tier": "general"
  },
@@ -15054,7 +15157,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -15753,7 +15856,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
   "tier": "general"
  },
@@ -15799,7 +15902,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -15892,7 +15995,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -15985,7 +16088,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -16231,7 +16334,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "MiniMaxAI/MiniMax-Text-01",
   "tier": "general"
  },
@@ -16278,7 +16381,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "mistralai/Ministral-3-3B-Instruct-2512",
   "tier": "general"
  },
@@ -16326,7 +16429,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "mistralai/Ministral-3-8B-Instruct-2512",
   "tier": "general"
  },
@@ -16624,7 +16727,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -16780,7 +16883,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -16834,7 +16937,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -16888,7 +16991,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -16980,7 +17083,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "moondream/moondream3-preview",
   "tier": "general"
  },
@@ -17027,7 +17130,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "moondream/moondream3.1-9B-A2B",
   "tier": "general"
  },
@@ -17213,7 +17316,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -17685,7 +17788,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -17730,7 +17833,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -17775,7 +17878,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -17867,7 +17970,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "nvidia/Nemotron-3.5-Content-Safety",
   "tier": "general"
  },
@@ -17961,7 +18064,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -18006,7 +18109,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -18100,7 +18203,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "nex-agi/Nex-N2.5-Pro",
   "tier": "general"
  },
@@ -18148,7 +18251,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "nex-agi/Nex-N2.6",
   "tier": "general"
  },
@@ -18347,7 +18450,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -18392,7 +18495,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -18437,7 +18540,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -18626,7 +18729,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "allenai/Olmo-3-32B-Think",
   "tier": "general"
  },
@@ -18911,7 +19014,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -18956,7 +19059,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -19001,7 +19104,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -19046,7 +19149,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -19091,7 +19194,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -19515,7 +19618,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -19701,7 +19804,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen2.5-72B-Instruct",
   "tier": "general"
  },
@@ -19747,7 +19850,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen2.5-Coder-32B-Instruct",
   "tier": "general"
  },
@@ -19794,7 +19897,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen2.5-VL-72B-Instruct",
   "tier": "general"
  },
@@ -19840,7 +19943,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -19885,7 +19988,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -19930,7 +20033,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-14B",
   "tier": "general"
  },
@@ -19976,7 +20079,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-30B-A3B",
   "tier": "general"
  },
@@ -20022,7 +20125,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-32B",
   "tier": "general"
  },
@@ -20069,7 +20172,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
   "tier": "general"
  },
@@ -20116,7 +20219,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
   "tier": "general"
  },
@@ -20210,7 +20313,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-Coder-Next",
   "tier": "general"
  },
@@ -20305,7 +20408,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-VL-235B-A22B-Instruct",
   "tier": "general"
  },
@@ -20352,7 +20455,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-VL-235B-A22B-Thinking",
   "tier": "general"
  },
@@ -20400,7 +20503,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-VL-30B-A3B-Instruct",
   "tier": "general"
  },
@@ -20448,7 +20551,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-VL-30B-A3B-Thinking",
   "tier": "general"
  },
@@ -20495,7 +20598,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-VL-32B-Instruct",
   "tier": "general"
  },
@@ -20543,7 +20646,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-VL-8B-Instruct",
   "tier": "general"
  },
@@ -20590,7 +20693,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3-VL-8B-Thinking",
   "tier": "general"
  },
@@ -20636,7 +20739,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -20681,7 +20784,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -20726,7 +20829,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -20868,7 +20971,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3.5-122B-A10B",
   "tier": "general"
  },
@@ -20916,7 +21019,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3.5-27B",
   "tier": "general"
  },
@@ -20964,7 +21067,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen3.5-35B-A3B",
   "tier": "general"
  },
@@ -21010,7 +21113,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -21055,7 +21158,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -21478,7 +21581,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -21523,7 +21626,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -21568,7 +21671,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -21613,7 +21716,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -21660,7 +21763,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "Qwen/Qwen4-35B-A3B",
   "tier": "general"
  },
@@ -21754,7 +21857,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -21799,7 +21902,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -21844,7 +21947,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "RekaAI/reka-flash-3",
   "tier": "general"
  },
@@ -22030,7 +22133,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -22075,7 +22178,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -22166,7 +22269,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -22211,7 +22314,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -22256,7 +22359,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "TheDrummer/Rocinante-12B-v1.1",
   "tier": "general"
  },
@@ -22302,7 +22405,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general"
  },
  {
@@ -22676,7 +22779,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "TheDrummer/Skyfall-36B-v2",
   "tier": "general"
  },
@@ -23337,7 +23440,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "prism-ml/Ternary-Bonsai-2-9B-gguf",
   "tier": "general"
  },
@@ -23432,7 +23535,7 @@
    "Multimodal"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "ByteDance-Seed/UI-TARS-1.5-7B",
   "tier": "general"
  },
@@ -23478,7 +23581,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
   "tier": "general"
  },
@@ -23573,7 +23676,7 @@
    "Long Context"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T04:58:34.034Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "TheDrummer/UnslopNemo-12B-v4.1",
   "tier": "general"
  },
@@ -23718,7 +23821,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T01:45:48.747Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "general",
   "benchmarkSources": {}
  },
@@ -24640,7 +24743,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T01:45:48.747Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "lightweight"
  },
  {
@@ -24843,7 +24946,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T01:45:48.747Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "lightweight"
  },
  {
@@ -24941,7 +25044,7 @@
    "Open Weights"
   ],
   "source": "demandsphere-mcp+huggingface",
-  "fetchedAt": "2026-12-11T01:45:48.747Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "lightweight",
   "benchmarkSources": {}
  },
@@ -24987,7 +25090,7 @@
    "Open Weights"
   ],
   "source": "openrouter",
-  "fetchedAt": "2026-12-11T01:45:48.747Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "hfRef": "mistralai/Mistral-Small-24B-Instruct-2501",
   "tier": "lightweight"
  },
@@ -25942,7 +26045,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T01:45:48.747Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "lightweight"
  },
  {
@@ -26136,7 +26239,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T01:45:48.747Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "lightweight"
  },
  {
@@ -26642,7 +26745,7 @@
    "Open Weights"
   ],
   "source": "huggingface-hub",
-  "fetchedAt": "2026-12-11T01:45:48.747Z",
+  "fetchedAt": "2026-12-11T22:36:19.422Z",
   "tier": "lightweight"
  }
 ]
