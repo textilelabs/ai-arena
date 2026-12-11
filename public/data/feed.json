@@ -1,5 +1,31 @@
 [
  {
+  "id": "feed-or:openai/gpt-6.3-astra",
+  "modelId": "or:openai/gpt-6.3-astra",
+  "title": "GPT-6.3 Astra listed",
+  "provider": "OpenAI",
+  "providerKey": "openai",
+  "released": "2026-12-11",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "gpt",
+  "tags": [
+   "Proprietary",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
+  "access": "Closed",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:google/gemini-nano-banana-3",
   "modelId": "or:google/gemini-nano-banana-3",
   "title": "Nano Banana 3 listed",
@@ -9227,6 +9253,30 @@
   "access": "Open",
   "type": "General",
   "benchmarkCount": 0
+ },
+ {
+  "id": "feed-hf:nvidia/Nemotron-Cascade-14B-Thinking",
+  "modelId": "hf:nvidia/Nemotron-Cascade-14B-Thinking",
+  "title": "Nemotron-Cascade-14B-Thinking ships",
+  "provider": "NVIDIA",
+  "providerKey": "nvidia",
+  "released": "2025-12-08",
+  "ultimateScore": 59.1,
+  "scoreStatus": "measured",
+  "measuredScore": 69,
+  "imputationReason": null,
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "nemotron",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "We're excited to introduce Nemotron-Cascade-14B-Thinking, a powerful general-purpose model trained through sequential and domain-wise reinforcement learning. Nemotron-Cascade-14B-Thinking is post-trained from the Qwen3-14B Base model, and it achieves best-in-class performance across a wide range of benchmarks. Different from Nemotron-Cascade-8B, Nemotron-Cascade-14B-Thinking is designed exclusively for the thinking mode. The training pipeline for Nemotron-Cascade begins with a multi-stage SFT phase to equip the model with foundational skills. Subsequently, Cascade RL is applied across multiple domains to further enhance the model’s performance in these areas.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Cascade-14B-Thinking",
+  "access": "Open",
+  "type": "Reasoning",
+  "benchmarkCount": 4
  },
  {
   "id": "feed-or:z-ai/glm-4.6v",

@@ -15,9 +15,9 @@
   "monogram": "AI",
   "color": "#10a37f",
   "blurb": "Maker of the GPT and o-series frontier models.",
-  "modelCount": 59,
-  "latestRelease": "2026-11-17",
-  "latestModel": "GPT-6.2 Astra"
+  "modelCount": 60,
+  "latestRelease": "2026-12-11",
+  "latestModel": "GPT-6.3 Astra"
  },
  {
   "key": "google",
@@ -105,7 +105,7 @@
   "monogram": "NV",
   "color": "#d39845",
   "blurb": "Models tracked from NVIDIA.",
-  "modelCount": 14,
+  "modelCount": 15,
   "latestRelease": "2026-11-18",
   "latestModel": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
  },
