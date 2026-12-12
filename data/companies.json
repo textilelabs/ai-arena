@@ -540,6 +540,16 @@
   "latestModel": "Extract"
  },
  {
+  "key": "shinmegamiboson",
+  "name": "Shinmegamiboson",
+  "monogram": "SH",
+  "color": "#d36445",
+  "blurb": "Models tracked from Shinmegamiboson.",
+  "modelCount": 2,
+  "latestRelease": "2026-12-05",
+  "latestModel": "Qwen4-35B-A3B-LookAtMyQuant-14.7GB"
+ },
+ {
   "key": "xiaomimimo",
   "name": "Xiaomimimo",
   "monogram": "XI",
