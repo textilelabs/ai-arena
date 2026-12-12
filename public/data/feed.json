@@ -51,6 +51,54 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-hf:shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
+  "modelId": "hf:shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
+  "title": "Qwen4-35B-A3B-LookAtMyQuant-14.7GB ships",
+  "provider": "Shinmegamiboson",
+  "providerKey": "shinmegamiboson",
+  "released": "2026-12-05",
+  "ultimateScore": 47.1,
+  "scoreStatus": "partial",
+  "measuredScore": 67.4,
+  "imputationReason": "Partial (1 verified benchmark). Omission penalty applied for missing benchmarks.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "qwen4",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "Qwen/Qwen4-35B-A3B compressed from 69.0 GB of transformer weights (111.0 GB including the 160-million-row n-gram table and input embedding) to 14.7 GB in memory (21.69 GB total on disk, including the v2 100M-token-counted 7.07 GB on-disk n-gram and input-embedding tables) using the LookAtMyQuant post-training quantization compiler, with zero retraining or fine-tuning. This is the recommended all-around tier for 24 GB Macs and 16–24 GB NVIDIA GPUs. On the 263-item unclipped long-reasoning benchmark (high thinking effort, 14,336-token thinking budget), it scores 88.59% overall — matching the untouched 16-bit original (87.07%) and ahead of Unsloth's larger UD-Q2KXL GGUF (87.45%, which needs 16.16 GB in memory and 27.67 GB on disk — 1.46 GB more memory and 5.98 GB more disk storage). With the v2 two-budget on-disk n-gram table (0 MB extra RAM), held-out 300-item PopQA + SimpleQA factual reca",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 1
+ },
+ {
+  "id": "feed-hf:shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+  "modelId": "hf:shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+  "title": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB listed",
+  "provider": "Shinmegamiboson",
+  "providerKey": "shinmegamiboson",
+  "released": "2026-12-05",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "qwen4",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "Qwen/Qwen4-35B-A3B packed into a 3.5 GB peak RAM + 10.6 GB flash split checkpoint (qwen4-packed-1-split) built directly from the 11.4 GB Distilled 2-Bit weights, sized to fit inside an 8 GB smartphone or 8 GB laptop memory budget. Dense layers, the output head, and the hottest routed experts stay resident in memory (2.90 GB of hot weights + switchable routers plus 0.256 GB of cold-expert LRU cache and ~0.45 GB of KV cache and runtime overhead; 15.62 GB cold flash including the upgraded v2 100M-token 7.07 GB n-gram/embedding tables, 18.56 GB total on disk). Cold experts live in 4,096-byte-aligned layerXXcold.bin files streamed via os.pread alongside the zero-RAM Layer-1 n-gram table (upgraded with parallel 16-way os.pread, optional --ple-ram-mb hot-bucket pinning, and 2–3 bit tail precision that recovers +6.4 pp on held-out PopQA+SimpleQA factual recall at 0 MB extra RAM). Two switchable ",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:qwen/qwen4-35b-a3b",
   "modelId": "or:qwen/qwen4-35b-a3b",
   "title": "Qwen4 35B A3B listed",
