@@ -570,6 +570,16 @@
   "latestModel": "Olmo 3 32B Think"
  },
  {
+  "key": "amazon-fmr",
+  "name": "Amazon Fmr",
+  "monogram": "AM",
+  "color": "#d38345",
+  "blurb": "Models tracked from Amazon Fmr.",
+  "modelCount": 1,
+  "latestRelease": "2026-11-23",
+  "latestModel": "Ergo"
+ },
+ {
   "key": "anthracite-org",
   "name": "Anthracite Org",
   "monogram": "AN",
