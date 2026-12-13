@@ -529,6 +529,30 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-hf:Amazon-FMR/Ergo",
+  "modelId": "hf:Amazon-FMR/Ergo",
+  "title": "Ergo listed",
+  "provider": "Amazon Fmr",
+  "providerKey": "amazon-fmr",
+  "released": "2026-11-23",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "ergo",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window. Amazon Bedrock. Ergo is available on Amazon Bedrock at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens, at over 400 output tokens per second. Zero data retention: Amazon does not store your prompts or outputs, and never uses them to train models. Ergo runs on the AWS Nitro System with zero operator access.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:xiaomi/mimo-v2.6-flash-mopd",
   "modelId": "or:xiaomi/mimo-v2.6-flash-mopd",
   "title": "MiMo-V2.6-Flash-MOPD listed",
