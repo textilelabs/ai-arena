@@ -1,5 +1,31 @@
 [
  {
+  "id": "feed-or:deepseek/deepseek-v4.1-flash-1214",
+  "modelId": "or:deepseek/deepseek-v4.1-flash-1214",
+  "title": "DeepSeek V4.1 Flash 1214 listed",
+  "provider": "DeepSeek",
+  "providerKey": "deepseek",
+  "released": "2026-12-14",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "deepseek",
+  "tags": [
+   "Open Weights",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:openai/gpt-6.3-astra",
   "modelId": "or:openai/gpt-6.3-astra",
   "title": "GPT-6.3 Astra listed",
@@ -754,6 +780,30 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-hf:openbmb/MiniCPM5-15B-A2.5B",
+  "modelId": "hf:openbmb/MiniCPM5-15B-A2.5B",
+  "title": "MiniCPM5-15B-A2.5B listed",
+  "provider": "Openbmb",
+  "providerKey": "openbmb",
+  "released": "2026-11-18",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "minicpm5",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "MiniCPM5-15B-A2.5B is a sparse Mixture-of-Experts (MoE) model in the MiniCPM5 series, designed for on-device agents. MiniCPM5-15B-A2.5B completes several agent tasks on its own, entirely on-device — planning, calling tools, and working step by step until each task is finished. Use this list to choose the model format that matches your runtime: MiniCPM5-15B-A2.5B has the following features: MiniCPM5-15B-A2.5B is a sparse Mixture-of-Experts (MoE) model, designed for native on-device agents. It runs locally on phones, PCs, and other edge devices, providing general work, coding, tool-use, and complex reasoning capabilities under constrained resources. The model supports hybrid thinking and long-context understanding, enabling it to fit into real personal workflows while keeping data and execution on the user's device.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-hf:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
   "modelId": "hf:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
   "title": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB listed",
@@ -1255,6 +1305,30 @@
   "sourceUrl": "https://openrouter.ai/meta/muse-ember",
   "access": "Closed",
   "type": "Reasoning",
+  "benchmarkCount": 0
+ },
+ {
+  "id": "feed-hf:nvidia/Qwen3.8-27B-SoloSpec",
+  "modelId": "hf:nvidia/Qwen3.8-27B-SoloSpec",
+  "title": "Qwen3.8-27B-SoloSpec listed",
+  "provider": "NVIDIA",
+  "providerKey": "nvidia",
+  "released": "2026-11-09",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "qwen3",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "SoloSpec turns a frozen language model into its own diffusion drafter. In the first pass, a LoRA adapter lets the model predict several masked tokens in parallel using bidirectional attention. In the second pass, the model turns the adapter off and verifies the proposals from left to right using causal attention. It keeps the accepted prefix and supplies the next token, preserving the base model’s output distribution. Figure 1 (left) from the SoloSpec paper. The dashed arrow carries the verifier’s top-k predictions into the next draft.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
+  "access": "Open",
+  "type": "General",
   "benchmarkCount": 0
  },
  {

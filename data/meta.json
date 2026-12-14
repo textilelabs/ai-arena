@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-14T02:50:37.496Z",
+ "generatedAt": "2026-12-14T23:47:04.384Z",
  "source": "openrouter+huggingface+vendor-notes",
- "modelCount": 541,
+ "modelCount": 544,
  "measuredCount": 115,
- "imputedCount": 426,
+ "imputedCount": 429,
  "sourceStatuses": [
   {
    "source": "openrouter",
    "status": "ok",
-   "models": 466,
-   "note": "0 new"
+   "models": 469,
+   "note": "1 new"
   },
   {
    "source": "huggingface-hub",
    "status": "ok",
    "models": 160,
-   "note": "0 new"
+   "note": "2 new"
   },
   {
    "source": "vendor-notes",
