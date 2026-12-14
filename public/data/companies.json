@@ -35,9 +35,9 @@
   "monogram": "D",
   "color": "#4d6bfe",
   "blurb": "Chinese lab behind DeepSeek V/R reasoning models.",
-  "modelCount": 26,
-  "latestRelease": "2026-10-17",
-  "latestModel": "DeepSeek V4.1 Flash 1017"
+  "modelCount": 27,
+  "latestRelease": "2026-12-14",
+  "latestModel": "DeepSeek V4.1 Flash 1214"
  },
  {
   "key": "mistral",
@@ -90,6 +90,16 @@
   "latestModel": "Qwen3.8-27B-UBTree"
  },
  {
+  "key": "nvidia",
+  "name": "NVIDIA",
+  "monogram": "NV",
+  "color": "#d39845",
+  "blurb": "Models tracked from NVIDIA.",
+  "modelCount": 16,
+  "latestRelease": "2026-11-18",
+  "latestModel": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+ },
+ {
   "key": "tencent",
   "name": "Tencent",
   "monogram": "T",
@@ -98,16 +108,6 @@
   "modelCount": 16,
   "latestRelease": "2026-11-17",
   "latestModel": "Hy4-flash-base"
- },
- {
-  "key": "nvidia",
-  "name": "NVIDIA",
-  "monogram": "NV",
-  "color": "#d39845",
-  "blurb": "Models tracked from NVIDIA.",
-  "modelCount": 15,
-  "latestRelease": "2026-11-18",
-  "latestModel": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
  },
  {
   "key": "moonshot",
@@ -320,6 +320,16 @@
   "latestModel": "Arete-27B"
  },
  {
+  "key": "openbmb",
+  "name": "Openbmb",
+  "monogram": "OP",
+  "color": "#5fd345",
+  "blurb": "Models tracked from Openbmb.",
+  "modelCount": 3,
+  "latestRelease": "2026-11-18",
+  "latestModel": "MiniCPM5-15B-A2.5B"
+ },
+ {
   "key": "ornith-ai",
   "name": "Ornith Ai",
   "monogram": "OR",
@@ -448,16 +458,6 @@
   "modelCount": 2,
   "latestRelease": "2025-07-07",
   "latestModel": "Morph V3 Fast"
- },
- {
-  "key": "openbmb",
-  "name": "Openbmb",
-  "monogram": "OP",
-  "color": "#5fd345",
-  "blurb": "Models tracked from Openbmb.",
-  "modelCount": 2,
-  "latestRelease": "2026-09-06",
-  "latestModel": "MiniCPM5-2B"
  },
  {
   "key": "perceptron",
