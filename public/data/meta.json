@@ -13,9 +13,8 @@
   },
   {
    "source": "huggingface-hub",
-   "status": "ok",
-   "models": 159,
-   "note": "0 new"
+   "status": "unavailable",
+   "note": "HF API 429"
   },
   {
    "source": "vendor-notes",
