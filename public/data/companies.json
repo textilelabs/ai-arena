@@ -5,9 +5,9 @@
   "monogram": "Q",
   "color": "#ff6a00",
   "blurb": "Alibaba's Qwen open-weight model series.",
-  "modelCount": 61,
-  "latestRelease": "2026-12-04",
-  "latestModel": "Qwen4 35B A3B"
+  "modelCount": 62,
+  "latestRelease": "2026-12-15",
+  "latestModel": "Qwen3.8 Flash Next"
  },
  {
   "key": "openai",
@@ -25,9 +25,9 @@
   "monogram": "G",
   "color": "#4285f4",
   "blurb": "Google DeepMind — the Gemini model line.",
-  "modelCount": 41,
-  "latestRelease": "2026-12-08",
-  "latestModel": "Nano Banana 3"
+  "modelCount": 42,
+  "latestRelease": "2026-12-15",
+  "latestModel": "Lyria 4"
  },
  {
   "key": "deepseek",
@@ -90,6 +90,16 @@
   "latestModel": "Qwen3.8-27B-UBTree"
  },
  {
+  "key": "tencent",
+  "name": "Tencent",
+  "monogram": "T",
+  "color": "#00a4f7",
+  "blurb": "Tencent Hunyuan model family.",
+  "modelCount": 17,
+  "latestRelease": "2026-11-17",
+  "latestModel": "Hy4-flash-base"
+ },
+ {
   "key": "nvidia",
   "name": "NVIDIA",
   "monogram": "NV",
@@ -98,16 +108,6 @@
   "modelCount": 16,
   "latestRelease": "2026-11-18",
   "latestModel": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
- },
- {
-  "key": "tencent",
-  "name": "Tencent",
-  "monogram": "T",
-  "color": "#00a4f7",
-  "blurb": "Tencent Hunyuan model family.",
-  "modelCount": 16,
-  "latestRelease": "2026-11-17",
-  "latestModel": "Hy4-flash-base"
  },
  {
   "key": "moonshot",
@@ -678,6 +678,16 @@
   "modelCount": 1,
   "latestRelease": "2026-09-11",
   "latestModel": "humanizer"
+ },
+ {
+  "key": "juice",
+  "name": "Juice",
+  "monogram": "JU",
+  "color": "#b745d3",
+  "blurb": "Models tracked from Juice.",
+  "modelCount": 1,
+  "latestRelease": "2026-12-15",
+  "latestModel": "Juice 1"
  },
  {
   "key": "kt",
