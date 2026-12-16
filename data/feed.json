@@ -129,6 +129,32 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-or:meta/muse-ember-1.1",
+  "modelId": "or:meta/muse-ember-1.1",
+  "title": "Muse Ember 1.1 listed",
+  "provider": "Meta",
+  "providerKey": "meta",
+  "released": "2026-12-08",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "muse",
+  "tags": [
+   "Proprietary",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to Muse Ember. It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/meta/muse-ember-1.1",
+  "access": "Closed",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:google/gemini-nano-banana-3",
   "modelId": "or:google/gemini-nano-banana-3",
   "title": "Nano Banana 3 listed",

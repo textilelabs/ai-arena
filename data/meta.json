@@ -1,19 +1,20 @@
 {
- "generatedAt": "2026-12-16T08:14:32.653Z",
+ "generatedAt": "2026-12-16T19:02:27.113Z",
  "source": "openrouter+huggingface+vendor-notes",
- "modelCount": 548,
+ "modelCount": 549,
  "measuredCount": 115,
- "imputedCount": 433,
+ "imputedCount": 434,
  "sourceStatuses": [
   {
    "source": "openrouter",
-   "status": "unavailable",
-   "note": "Unterminated string in JSON at position 868216"
+   "status": "ok",
+   "models": 473,
+   "note": "1 new"
   },
   {
    "source": "huggingface-hub",
    "status": "ok",
-   "models": 160,
+   "models": 159,
    "note": "0 new"
   },
   {
