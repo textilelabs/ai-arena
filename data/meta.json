@@ -1,20 +1,21 @@
 {
- "generatedAt": "2026-12-15T05:26:12.543Z",
+ "generatedAt": "2026-12-16T03:50:22.533Z",
  "source": "openrouter+huggingface+vendor-notes",
- "modelCount": 544,
+ "modelCount": 548,
  "measuredCount": 115,
- "imputedCount": 429,
+ "imputedCount": 433,
  "sourceStatuses": [
   {
    "source": "openrouter",
    "status": "ok",
-   "models": 469,
-   "note": "0 new"
+   "models": 473,
+   "note": "3 new"
   },
   {
    "source": "huggingface-hub",
-   "status": "unavailable",
-   "note": "HF API 429"
+   "status": "ok",
+   "models": 160,
+   "note": "1 new"
   },
   {
    "source": "vendor-notes",
