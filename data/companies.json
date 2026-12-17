@@ -45,9 +45,9 @@
   "monogram": "M",
   "color": "#ff7000",
   "blurb": "European lab behind the Mistral and Mixtral families.",
-  "modelCount": 25,
-  "latestRelease": "2026-11-20",
-  "latestModel": "Pixtral Large 2502"
+  "modelCount": 27,
+  "latestRelease": "2026-12-17",
+  "latestModel": "Mistral 5 Flash"
  },
  {
   "key": "meta",
