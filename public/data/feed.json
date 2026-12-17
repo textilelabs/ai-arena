@@ -1,5 +1,29 @@
 [
  {
+  "id": "feed-hf:LoyalAI/loyal-6gb",
+  "modelId": "hf:LoyalAI/loyal-6gb",
+  "title": "loyal-6gb listed",
+  "provider": "Loyalai",
+  "providerKey": "loyalai",
+  "released": "2026-12-16",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "loyal",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "26.90B parameters · 262K context · Ternary weights · Thinking and tool calls · First checkpoint Loyal 6GB is a 27B ternary model built for local AI: a personal assistant that runs on your own computer. Almost every weight is stored as -1, 0 or +1, so the whole model, tokenizer and chat template included, is one 6.16 GB GGUF, 8.7 times smaller than the same model at 16 bits (53.8 GB). That is small enough to run on a laptop next to your other apps, so what you ask it stays on your machine. We built it for the work an assistant does: following your instructions, calling the right tools and seeing a job",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "access": "Open",
+  "type": "Reasoning",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:juice/juice-1",
   "modelId": "or:juice/juice-1",
   "title": "Juice 1 listed",

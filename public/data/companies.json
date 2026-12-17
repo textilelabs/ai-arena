@@ -720,6 +720,16 @@
   "latestModel": "LFM2.5-24B-A2B"
  },
  {
+  "key": "loyalai",
+  "name": "Loyalai",
+  "monogram": "LO",
+  "color": "#45d3cc",
+  "blurb": "Models tracked from Loyalai.",
+  "modelCount": 1,
+  "latestRelease": "2026-12-16",
+  "latestModel": "loyal-6gb"
+ },
+ {
   "key": "motif-technologies",
   "name": "Motif Technologies",
   "monogram": "MO",
