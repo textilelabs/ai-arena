@@ -52,6 +52,32 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-or:nex-agi/nex-ic",
+  "modelId": "or:nex-agi/nex-ic",
+  "title": "Nex-IC listed",
+  "provider": "Nex Agi",
+  "providerKey": "nex-agi",
+  "released": "2026-12-17",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "nex",
+  "tags": [
+   "Open Weights",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "Nex-IC is a multimodal agentic model from Nex-AGI, built on DeepSeek-V4.1-Flash-1017 for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/nex-agi/nex-ic",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:mistralai/mistral-5-nano",
   "modelId": "or:mistralai/mistral-5-nano",
   "title": "Mistral 5 Nano listed",
