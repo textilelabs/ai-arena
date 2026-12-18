@@ -25,9 +25,9 @@
   "monogram": "G",
   "color": "#4285f4",
   "blurb": "Google DeepMind — the Gemini model line.",
-  "modelCount": 42,
-  "latestRelease": "2026-12-15",
-  "latestModel": "Lyria 4"
+  "modelCount": 43,
+  "latestRelease": "2026-12-18",
+  "latestModel": "Gemini Helium"
  },
  {
   "key": "deepseek",

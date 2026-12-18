@@ -1,5 +1,31 @@
 [
  {
+  "id": "feed-or:google/gemini-helium",
+  "modelId": "or:google/gemini-helium",
+  "title": "Gemini Helium listed",
+  "provider": "Google",
+  "providerKey": "google",
+  "released": "2026-12-18",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "gemini",
+  "tags": [
+   "Proprietary",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/google/gemini-helium",
+  "access": "Closed",
+  "type": "Reasoning",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:mistralai/mistral-5-flash",
   "modelId": "or:mistralai/mistral-5-flash",
   "title": "Mistral 5 Flash listed",
