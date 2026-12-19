@@ -1,5 +1,29 @@
 [
  {
+  "id": "feed-hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "modelId": "hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "title": "Nemotron-Labs-Cascade-3-30B-A3B ships",
+  "provider": "NVIDIA",
+  "providerKey": "nvidia",
+  "released": "2026-12-18",
+  "ultimateScore": 72.4,
+  "scoreStatus": "partial",
+  "measuredScore": 92.7,
+  "imputationReason": "Partial (1 verified benchmark). Omission penalty applied for missing benchmarks.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "nemotron",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that delivers best-in-class agentic coding capabilities. To get there, we massively scaled environments and data for agentic coding, building nearly 1M environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation. Cascade-3 builds on our earlier Nemotron-Cascade and Cascade-2 work. It is trained with Cascade RL and multi-domain on-policy distillation (MOPD).",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "access": "Open",
+  "type": "Reasoning",
+  "benchmarkCount": 1
+ },
+ {
   "id": "feed-or:google/gemini-helium",
   "modelId": "or:google/gemini-helium",
   "title": "Gemini Helium listed",

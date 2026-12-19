@@ -90,6 +90,16 @@
   "latestModel": "Qwen3.8-27B-UBTree"
  },
  {
+  "key": "nvidia",
+  "name": "NVIDIA",
+  "monogram": "NV",
+  "color": "#d39845",
+  "blurb": "Models tracked from NVIDIA.",
+  "modelCount": 17,
+  "latestRelease": "2026-12-18",
+  "latestModel": "Nemotron-Labs-Cascade-3-30B-A3B"
+ },
+ {
   "key": "tencent",
   "name": "Tencent",
   "monogram": "T",
@@ -98,16 +108,6 @@
   "modelCount": 17,
   "latestRelease": "2026-11-17",
   "latestModel": "Hy4-flash-base"
- },
- {
-  "key": "nvidia",
-  "name": "NVIDIA",
-  "monogram": "NV",
-  "color": "#d39845",
-  "blurb": "Models tracked from NVIDIA.",
-  "modelCount": 16,
-  "latestRelease": "2026-11-18",
-  "latestModel": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
  },
  {
   "key": "moonshot",
