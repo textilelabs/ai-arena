@@ -1,5 +1,30 @@
 [
  {
+  "id": "feed-or:prime-intellect/intellect-4",
+  "modelId": "or:prime-intellect/intellect-4",
+  "title": "INTELLECT-4 listed",
+  "provider": "Prime Intellect",
+  "providerKey": "prime-intellect",
+  "released": "2026-12-19",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "intellect",
+  "tags": [
+   "Open Weights",
+   "Long Context"
+  ],
+  "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/prime-intellect/intellect-4",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
   "modelId": "hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
   "title": "Nemotron-Labs-Cascade-3-30B-A3B ships",
@@ -21,6 +46,32 @@
   "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
   "access": "Open",
   "type": "Reasoning",
+  "benchmarkCount": 1
+ },
+ {
+  "id": "feed-or:meta/muse-glimmer-1.5",
+  "modelId": "or:meta/muse-glimmer-1.5",
+  "title": "Muse Glimmer 1.5 ships",
+  "provider": "Meta",
+  "providerKey": "meta",
+  "released": "2026-12-18",
+  "ultimateScore": 24.7,
+  "scoreStatus": "partial",
+  "measuredScore": 41.2,
+  "imputationReason": "Partial (1 verified benchmark). Omission penalty applied for missing benchmarks.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "muse",
+  "tags": [
+   "Open Weights",
+   "Multimodal",
+   "Long Context"
+  ],
+  "summary": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/meta/muse-glimmer-1.5",
+  "access": "Open",
+  "type": "General",
   "benchmarkCount": 1
  },
  {

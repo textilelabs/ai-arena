@@ -55,9 +55,9 @@
   "monogram": "M",
   "color": "#0668e1",
   "blurb": "Meta AI — open-weight Llama foundation models.",
-  "modelCount": 24,
-  "latestRelease": "2026-12-08",
-  "latestModel": "Muse Ember 1.1"
+  "modelCount": 25,
+  "latestRelease": "2026-12-18",
+  "latestModel": "Muse Glimmer 1.5"
  },
  {
   "key": "anthropic",
@@ -788,6 +788,16 @@
   "modelCount": 1,
   "latestRelease": "2026-08-24",
   "latestModel": "phonellm-alpha-1"
+ },
+ {
+  "key": "prime-intellect",
+  "name": "Prime Intellect",
+  "monogram": "PR",
+  "color": "#d3bc45",
+  "blurb": "Models tracked from Prime Intellect.",
+  "modelCount": 1,
+  "latestRelease": "2026-12-19",
+  "latestModel": "INTELLECT-4"
  },
  {
   "key": "recursivesi",
