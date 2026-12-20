@@ -153,6 +153,30 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-hf:tencent/Qwen4-35B-A3B-DSpine2-b8",
+  "modelId": "hf:tencent/Qwen4-35B-A3B-DSpine2-b8",
+  "title": "Qwen4-35B-A3B-DSpine2-b8 listed",
+  "provider": "Tencent",
+  "providerKey": "tencent",
+  "released": "2026-12-17",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "qwen4",
+  "tags": [
+   "Open Weights"
+  ],
+  "summary": "DSpine2 is a 0.6B draft model trained on 128K-token sequences for speculative decoding with Qwen4-35B-A3B. Each 8-token block pairs one anchor token with seven draft proposals. We evaluated all six methods on 3,000 prompts across eight task categories, with context lengths spanning 0–128K tokens. DSpine2 averaged 4.02 tokens per verification step overall and 5.12 for 64K–128K contexts.",
+  "highlights": [],
+  "sourceUrl": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
+  "access": "Open",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:mistralai/mistral-5-nano",
   "modelId": "or:mistralai/mistral-5-nano",
   "title": "Mistral 5 Nano listed",

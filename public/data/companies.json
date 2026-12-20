@@ -90,6 +90,16 @@
   "latestModel": "Qwen3.8-27B-UBTree"
  },
  {
+  "key": "tencent",
+  "name": "Tencent",
+  "monogram": "T",
+  "color": "#00a4f7",
+  "blurb": "Tencent Hunyuan model family.",
+  "modelCount": 18,
+  "latestRelease": "2026-12-17",
+  "latestModel": "Qwen4-35B-A3B-DSpine2-b8"
+ },
+ {
   "key": "nvidia",
   "name": "NVIDIA",
   "monogram": "NV",
@@ -98,16 +108,6 @@
   "modelCount": 17,
   "latestRelease": "2026-12-18",
   "latestModel": "Nemotron-Labs-Cascade-3-30B-A3B"
- },
- {
-  "key": "tencent",
-  "name": "Tencent",
-  "monogram": "T",
-  "color": "#00a4f7",
-  "blurb": "Tencent Hunyuan model family.",
-  "modelCount": 17,
-  "latestRelease": "2026-11-17",
-  "latestModel": "Hy4-flash-base"
  },
  {
   "key": "moonshot",
