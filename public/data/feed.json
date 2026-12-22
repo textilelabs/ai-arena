@@ -407,6 +407,30 @@
   "benchmarkCount": 0
  },
  {
+  "id": "feed-or:scaledown/toolcall-fast",
+  "modelId": "or:scaledown/toolcall-fast",
+  "title": "Toolcall Fast listed",
+  "provider": "Scaledown",
+  "providerKey": "scaledown",
+  "released": "2026-12-15",
+  "ultimateScore": 0,
+  "scoreStatus": "imputed",
+  "measuredScore": null,
+  "imputationReason": "No verified benchmark data — scored at floor (0). Missing-data models are no longer granted a grace-period baseline.",
+  "ceilingReason": null,
+  "floorReason": null,
+  "family": "toolcall",
+  "tags": [
+   "Proprietary"
+  ],
+  "summary": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+  "highlights": [],
+  "sourceUrl": "https://openrouter.ai/scaledown/toolcall-fast",
+  "access": "Closed",
+  "type": "General",
+  "benchmarkCount": 0
+ },
+ {
   "id": "feed-or:deepseek/deepseek-v4.1-flash-1214",
   "modelId": "or:deepseek/deepseek-v4.1-flash-1214",
   "title": "DeepSeek V4.1 Flash 1214 listed",

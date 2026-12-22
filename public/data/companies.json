@@ -340,6 +340,16 @@
   "latestModel": "Ornith-1.5-122B"
  },
  {
+  "key": "scaledown",
+  "name": "Scaledown",
+  "monogram": "SC",
+  "color": "#d3d345",
+  "blurb": "Models tracked from Scaledown.",
+  "modelCount": 3,
+  "latestRelease": "2026-12-15",
+  "latestModel": "Toolcall Fast"
+ },
+ {
   "key": "stepfun",
   "name": "Stepfun",
   "monogram": "ST",
@@ -528,16 +538,6 @@
   "modelCount": 2,
   "latestRelease": "2024-12-18",
   "latestModel": "Llama 3.3 Euryale 70B"
- },
- {
-  "key": "scaledown",
-  "name": "Scaledown",
-  "monogram": "SC",
-  "color": "#d3d345",
-  "blurb": "Models tracked from Scaledown.",
-  "modelCount": 2,
-  "latestRelease": "2026-10-13",
-  "latestModel": "Extract"
  },
  {
   "key": "shinmegamiboson",
