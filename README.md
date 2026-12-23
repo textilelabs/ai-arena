@@ -1,99 +1,56 @@
-# AI Arena — Frontier Model Tracker v2.0
+# AI Arena
 
-A self-updating PWA tracking frontier AI models with a **reality-corrected** arena
-leaderboard and a deterministic **Smart Report** email dispatch system.
+New AI models, news, benchmarks and rankings in one place, updated every hour.
+Live at **https://textilelabs.github.io/ai-arena/**
 
-- **Reality Correction:** Flagships (Fable, Mythos, Opus) lead the board. The math no
-  longer rewards lightweight/utility models for missing data — missing hyper-difficult
-  benchmarks incur an **omission penalty**, and an **intelligence ceiling** hard-caps
-  lightweights below flagships unless they sweep the hardest benchmarks (SWE-bench & HLE)
-  with verified, non-imputed data.
-- **Personal Dispatch System:** A 4th tab (Settings) lets you enter an email and
-  configure frequency / time / content. A **Send Test Digest Now** button dispatches a
-  deterministic, AI-free Smart Report summarising the arena data.
-- **Zero-cost infra:** GitHub Actions (free tier) runs the scrape→score→validate→build
-  pipeline and deploys to a `gh-pages` branch on a schedule. A separate job emails
-  subscribers via your SMTP secrets.
-- **No AI APIs:** The digest is generated with strict deterministic logic + string
-  formatting from the fetched JSON — no LLMs.
+No API keys, no AI calls, nothing to pay for. GitHub runs everything.
 
-## Quick start (local)
+## What's in it
 
-```bash
-npm install
-npm run score          # apply reality-corrected scoring → public/data/*.json
-npm run validate       # reality-check: flagships on top, no missing-data reward
-npm run dev            # Vite (:5173) + dispatch server (:8787)
-```
+- **News**: lab announcements, press, research and Hacker News, with the same event grouped into one story and markers for what's new since you last looked.
+- **Leaderboard**: one overall score, plus Epoch's index and every Arena board. Also shows progress over time and value for money.
+- **Models**: a searchable library with test results, prices and context sizes.
+- **Labs**: who makes what, their best model and their latest posts.
+- **Videos**: new WorldofAI uploads with tap-to-jump topics.
 
-Open http://localhost:5173 → **Settings** → enter your email → **Send Test Digest Now**.
+## How the score works
 
-With no SMTP credentials configured, the digest is delivered to a real, viewable
-[Ethereal Email](https://ethereal.email) test inbox (the response includes a preview URL).
-To send to your actual inbox, copy `.env.example` → `.env` and fill in SMTP creds
-(Gmail app password, Brevo, Mailtrap, Resend, AWS SES, etc.).
+Half comes from tests ([Epoch AI](https://epoch.ai/benchmarks)) and half from people's votes ([Arena](https://arena.ai/leaderboard)). The two are lined up using models that appear on both. 100 is the best model right now; 50 is the middle of the recent pack. A model with only one half is *provisional* and gets no rank. The code never looks at a model's name or maker: there's a test that swaps every lab's name and checks the scores don't move. See `scripts/lib/score.ts`.
 
-## Scripts
+## How it updates
 
-| Script | What it does |
+`.github/workflows/update-data.yml` runs every hour:
+
+1. `npm run collect` reads every source. If one is down, its last good data stays and the app says so.
+2. `npm run check` looks for anything broken. If it finds something, nothing is published and the site keeps its last version.
+3. The app is built and published to the `gh-pages` branch.
+
+To run it by hand: **Actions → Update AI Arena → Run workflow**.
+
+GitHub's Pages setting should be **Deploy from a branch → `gh-pages` / root**.
+
+## Email digest (optional)
+
+Add these under **Settings → Secrets and variables → Actions**:
+
+| Secret | What it is |
 | --- | --- |
-| `npm run dev` | Vite + local dispatch server (concurrently) |
-| `npm run build` | `tsc -b && vite build` → `dist/` |
-| `npm run score` | Re-score committed data → `public/data/{models,feed,meta}.json` |
-| `npm run update-data` | Scrape (HuggingFace Hub, best-effort) + score + write |
-| `npm run validate` | Reality-check assertions (flagships on top, ceiling enforced) |
-| `npm run test:dispatch` | Dispatch self-test (Ethereal) |
-| `npm run send-digest` | Production dispatch (reads `dispatch/subscribers.json`, SMTP secrets) |
+| `SMTP_HOST`, `SMTP_PORT` | Your email provider, e.g. `smtp.gmail.com` and `587` |
+| `SMTP_USER`, `SMTP_PASS` | Login. For Gmail this is an app password, not your real one |
+| `SMTP_FROM` | The "from" address |
+| `DIGEST_SUBSCRIBERS` | Copy this from the app: tap *Updated…*, then *Copy recipient list* |
 
-## Scoring engine (`src/lib/scoring.ts`)
+## Changing things
 
-1. **Vendor-verified baselines** (`scripts/fixtures/vendor-baselines.ts`) fill real
-   flagship data from system cards (e.g. Fable 5's GPQA & HLE) — not imputation.
-2. **Weighted verified mean** — SWE-bench Verified (0.18) & HLE (0.17) weighted highest.
-3. **Hyper-dominant omission penalty** — missing hyper/hard/medium benchmarks subtract
-   6.0 / 2.2 / 1.3 points respectively. No grace-period imputation.
-4. **Intelligence ceiling** — lightweight models (`params < 35B` or mini/small/haiku/etc.)
-   are capped below the established-flagship floor unless they sweep the hardest
-   benchmarks (SWE ≥ 70 & HLE ≥ 40) with verified data.
+| To change | Edit |
+| --- | --- |
+| News sources | `FEEDS` in `scripts/lib/news.ts` |
+| YouTube channel | `CHANNEL` in `scripts/lib/videos.ts` |
+| Score weights | `VOTE_WEIGHTS` in `scripts/lib/score.ts` |
+| Lab names and descriptions | `scripts/lib/names.ts`, `scripts/labs.json` |
 
-## Deploy to GitHub
+On a computer: `npm install`, `npm run collect`, `npm run dev`. Tests: `npm test`.
 
-This project is built for **manual deployment** — you push it to a new repo and GitHub
-Actions takes over. `vite.config.ts` reads `VITE_BASE_PATH` (set automatically by the
-workflow to `/<repo>/`), so the PWA works on a project Pages URL out of the box.
+## Credits
 
-1. Create a new GitHub repo, push this folder to it (`git push origin main`).
-2. **Settings → Pages → Source = Deploy from a branch = `gh-pages` / root.** The first
-   workflow run creates the `gh-pages` branch.
-3. (Optional) For production email dispatch, add repository secrets:
-   `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`, and
-   add yourself to `dispatch/subscribers.json` (see `subscribers.example.json`).
-
-The workflow (`.github/workflows/update-data.yml`) runs on push, daily at 08:00 UTC,
-and manually — scraping, scoring, building, deploying, and (on schedule/manual) emailing
-subscribers.
-
-## Project structure
-
-```
-ai-arena-src/
-├─ public/data/            # models.json, feed.json, companies.json, meta.json (generated)
-├─ src/
-│  ├─ lib/scoring.ts       # reality-corrected scoring engine
-│  ├─ lib/{data,format}.ts # loaders + formatters
-│  ├─ views/               # Feed, Arena, Archive, Settings
-│  ├─ components/          # BottomNav, ModelRow, TimelineGraph
-│  └─ index.css           # glassmorphic dark design system
-├─ scripts/
-│  ├─ lib/pipeline.ts     # shared score+finalize pipeline
-│  ├─ score-models.ts     # npm run score
-│  ├─ update-data.ts      # npm run update-data (scrape+score)
-│  ├─ validate-ranks.ts   # npm run validate
-│  ├─ send-digest.ts      # production dispatch
-│  └─ fixtures/vendor-baselines.ts
-├─ server/
-│  ├─ dev-server.mjs      # local dispatch (nodemailer + Ethereal fallback)
-│  └─ digest.mjs          # deterministic digest generator
-├─ dispatch/              # subscribers.json (+ example)
-└─ .github/workflows/update-data.yml
-```
+Epoch AI, *Capabilities & benchmarking* and the Arena leaderboard dataset are both CC BY 4.0; scores are rescaled and combined here. Model listings from OpenRouter and Hugging Face. Several lab feeds come from [Olshansk/rss-feeds](https://github.com/Olshansk/rss-feeds). Headlines belong to their publishers.

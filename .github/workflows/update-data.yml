@@ -1,149 +1,73 @@
-# =============================================================================
-# AI Arena — Self-updating data pipeline + GitHub Pages deploy + dispatch.
-# =============================================================================
-# Triggers the moment you push to the default branch, on a daily schedule,
-# and manually. It:
-#   1. scrapes (HuggingFace Hub, best-effort) + applies the reality-corrected
-#      scoring engine + vendor-verified flagship baselines,
-#   2. runs the Reality-Check validation (flagships on top, no missing-data
-#      reward, intelligence ceiling enforced),
-#   3. builds the Vite PWA with the correct GitHub Pages base path,
-#   4. deploys `dist/` to a `gh-pages` branch (classic, reliable),
-#   5. (separate job) sends the deterministic Smart Report to every subscriber
-#      in dispatch/subscribers.json via your SMTP secrets.
-#
-# Zero cost (GitHub Actions free tier). No AI APIs. Push to the repo root and
-# this takes over autonomously.
-# =============================================================================
-
-name: Update Data & Deploy
+# Every hour: collect → check → build → publish. Free, no API keys, no AI.
+# If the check fails, nothing is published and the site keeps its last version.
+name: Update AI Arena
 
 on:
   push:
-    branches: [main, master]
+    branches: [main]
   schedule:
-    # Data refresh every 6 hours — re-scrape, re-score, redeploy.
-    - cron: "0 0,6,12,18 * * *"
-    # Separate daily slot that also sends the Smart Report digest, so moving the
-    # refresh to 6-hourly doesn't email subscribers four times a day.
-    - cron: "30 8 * * *"
+    - cron: "17 * * * *" # hourly, off the busy top of the hour
+    - cron: "41 8 * * *" # once a day: also saves a backup and sends the digest
   workflow_dispatch:
-    inputs:
-      send_digest:
-        description: "Also send the Smart Report digest to subscribers"
-        type: boolean
-        default: false
 
-# Let the workflow push to gh-pages and read the repo.
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: ai-arena-update
+  group: ai-arena
   cancel-in-progress: false
 
 jobs:
-  build-deploy:
-    name: Scrape · Score · Build · Deploy
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          fetch-depth: 1
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
+          node-version: 22
           cache: npm
+      - run: npm ci
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Scrape + score data
-        run: npm run update-data
-
-      - name: Reality-check validation
-        run: npm run validate
-
-      - name: Commit refreshed data
+      # The live site holds the newest news, videos and history, so start from there.
+      - name: Pick up where the last run left off
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/*.json
-          if git diff --staged --quiet; then
-            echo "No data changes to commit."
-          else
-            git commit -m "chore(data): refresh arena scores [skip ci]"
-            git push
-          fi
+          git fetch --depth=1 origin gh-pages || exit 0
+          for f in models leaderboard labs news videos history status; do
+            if git cat-file -e "FETCH_HEAD:data/history.json" 2>/dev/null && git cat-file -e "FETCH_HEAD:data/$f.json" 2>/dev/null; then
+              git show "FETCH_HEAD:data/$f.json" > "public/data/$f.json"
+            fi
+          done
 
-      - name: Compute GitHub Pages base path
-        id: base
-        run: |
-          REPO="${GITHUB_REPOSITORY##*/}"
-          if [ "$REPO" = "${GITHUB_REPOSITORY%%/*}.github.io" ]; then
-            echo "base=/" >> "$GITHUB_OUTPUT"
-          else
-            echo "base=/$REPO/" >> "$GITHUB_OUTPUT"
-          fi
-          echo "Detected base path: $(cat "$GITHUB_OUTPUT")"
+      - run: npm test
+      - run: npm run collect
+      - run: npm run check
 
-      - name: Build PWA
-        env:
-          VITE_BASE_PATH: ${{ steps.base.outputs.base }}
+      - name: Build
         run: npm run build
+        env:
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
 
-      - name: Deploy to gh-pages branch
+      - name: Publish
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
-          keep_files: false
-          user_name: "github-actions[bot]"
-          user_email: "41898282+github-actions[bot]@users.noreply.github.com"
-          commit_message: "deploy: AI Arena PWA"
+          force_orphan: true # one commit, so the repo never bloats
 
-  dispatch:
-    name: Send Smart Report digest
-    runs-on: ubuntu-latest
-    # Only the daily 08:30 slot dispatches, plus manual runs that ask for it.
-    if: github.event.schedule == '30 8 * * *' || (github.event_name == 'workflow_dispatch' && inputs.send_digest)
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Scrape + score (ensure fresh digest source)
-        run: npm run update-data
-
-      - name: Check for subscribers
-        id: subs
-        env:
-          DIGEST_SUBSCRIBERS: ${{ secrets.DIGEST_SUBSCRIBERS }}
+      # A daily commit is a backup, and stops GitHub pausing the schedule after 60 quiet days.
+      - name: Daily backup
+        if: github.event.schedule == '41 8 * * *' || github.event_name == 'push'
         run: |
-          if [ -f dispatch/subscribers.json ] || [ -n "$DIGEST_SUBSCRIBERS" ]; then
-            echo "exists=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "exists=false" >> "$GITHUB_OUTPUT"
-            echo "No subscribers (dispatch/subscribers.json or DIGEST_SUBSCRIBERS) — skipping digest."
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          git diff --staged --quiet || git commit -m "Daily data backup [skip ci]"
+          git pull --rebase --autostash -q && git push || echo "Backup skipped this time."
 
-      - name: Send deterministic Smart Report
-        if: steps.subs.outputs.exists == 'true'
+      - name: Email digest
+        if: github.event.schedule == '41 8 * * *'
+        run: npm run send-digest
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
@@ -151,6 +75,4 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           SMTP_FROM: ${{ secrets.SMTP_FROM }}
-          # Optional: recipients kept private in a secret instead of a committed file.
           DIGEST_SUBSCRIBERS: ${{ secrets.DIGEST_SUBSCRIBERS }}
-        run: npx tsx scripts/send-digest.ts

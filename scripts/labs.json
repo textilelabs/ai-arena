@@ -1,0 +1,21 @@
+{
+ "alibaba": "Alibaba's Qwen open-weight model series.",
+ "openai": "Maker of the GPT and o-series frontier models.",
+ "google": "Google DeepMind — the Gemini model line.",
+ "deepseek": "Chinese lab behind DeepSeek V/R reasoning models.",
+ "mistral": "European lab behind the Mistral and Mixtral families.",
+ "anthropic": "Creator of the Claude model family and originator of Constitutional AI.",
+ "meta": "Meta AI — open-weight Llama foundation models.",
+ "zhipu": "Chinese lab behind the GLM model family.",
+ "tencent": "Tencent Hunyuan model family.",
+ "moonshot": "Builder of the Kimi long-context models.",
+ "bytedance": "ByteDance — Doubao and Seed models.",
+ "minimax": "Chinese lab behind the MiniMax-01 and M-series models.",
+ "xai": "Elon Musk's lab, builder of the Grok models.",
+ "amazon": "Amazon — Nova foundation models.",
+ "cohere": "Enterprise-focused lab behind the Command models.",
+ "microsoft": "Microsoft — Phi small language models and MAI-1.",
+ "thinkingmachines": "Mira Murati's lab building open multimodal models.",
+ "nous": "Independent open-weights research lab.",
+ "meituan": "Meituan LongCat model line."
+}

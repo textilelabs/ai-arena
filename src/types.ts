@@ -1,119 +1,168 @@
-// Shared data types for AI Arena.
+// Shapes of the JSON files the collector writes and the app reads.
 
-export type BenchmarkKey =
-  | "mmlu_pro"
-  | "humaneval"
-  | "math500"
-  | "gpqa_diamond"
-  | "livecode_bench"
-  | "aime"
-  | "swe_bench"
-  | "hle";
+export type BoardKey =
+  | "text"
+  | "webdev"
+  | "agent"
+  | "vision"
+  | "search"
+  | "document"
+  | "text_to_image"
+  | "image_edit"
+  | "text_to_video"
+  | "image_to_video";
 
-export type ScoreStatus = "measured" | "partial" | "imputed";
-
-export type BenchmarkSource = "measured" | "vendor";
-
-export interface Benchmarks {
-  mmlu_pro?: number | null;
-  humaneval?: number | null;
-  math500?: number | null;
-  gpqa_diamond?: number | null;
-  swe_bench?: number | null;
-  livecode_bench?: number | null;
-  aime?: number | null;
-  hle?: number | null;
+/** A model's place on one Arena board. */
+export interface BoardResult {
+  rank: number;
+  rating: number;
+  low: number;
+  high: number;
+  votes: number | null;
+  /** The exact entry on the board, e.g. "GPT-6.3 Astra (Max)". */
+  as: string;
 }
 
-export interface Model {
+/** Position on Epoch's capability scale. */
+export interface TestResult {
+  value: number;
+  low: number | null;
+  high: number | null;
+  /** How many of Epoch's index tests this model has a result on. */
+  tests: number;
+  /** True when Epoch hasn't published an index score yet and we worked it out from its raw tests. */
+  estimated: boolean;
+}
+
+export type Standing = "ranked" | "provisional";
+
+/** One row of the overall leaderboard. */
+export interface Ranked {
   id: string;
   name: string;
-  provider: string;
-  providerKey: string;
-  family?: string | null;
-  generation?: number | null;
-  country?: string | null;
-  type?: string | null;
-  access?: string | null;
-  released?: string | null;
-  cutoff?: string | null;
-  parameters?: string | null;
-  contextWindow?: string | null;
-  contextTokens?: number | null;
-  pricing?: any;
-  multimodal?: boolean;
-  reasoning?: boolean;
-  description?: string | null;
-  sourceUrl?: string | null;
-  benchmarks: Benchmarks;
-  // Per-benchmark provenance: which key came from measured vs vendor data.
-  benchmarkSources?: Partial<Record<BenchmarkKey, BenchmarkSource>>;
-  normalized?: Partial<Record<BenchmarkKey, number | null>>;
-  benchmarkCount: number;
-  measuredScore?: number | null;
-  ultimateScore: number;
-  scoreStatus: ScoreStatus;
-  imputationReason?: string | null;
-  ceilingReason?: string | null;
-  floorReason?: string | null;
-  tier?: string;
-  tags?: string[];
-  source?: string | null;
-  fetchedAt?: string | null;
-  // HuggingFace mirror id ("org/repo"), when known, for a model not itself
-  // sourced from the HF Hub (e.g. an OpenRouter-discovered open-weight model).
-  // Lets the pipeline revisit its model card on a later run for benchmarks.
-  hfRef?: string | null;
+  lab: string;
+  released: string | null;
+  open: boolean | null;
+  /** 0–100. 100 is the best model right now, 50 is the middle of the board. */
+  score: number;
+  standing: Standing;
+  /** Only ranked models get a number. */
+  rank: number | null;
+  /** Places gained (+) or lost (−) against a week ago. null when it wasn't ranked then. */
+  move: number | null;
+  tests: number | null;
+  votes: number | null;
+  /** $ per million tokens, blended 3 parts in to 1 part out. */
+  price: number | null;
 }
 
-export interface FeedItem {
+export interface BoardRow extends BoardResult {
+  /** Library id when the entry matches a model we track. */
+  id: string | null;
+  lab: string;
+}
+
+export interface Board {
+  key: BoardKey;
+  published: string | null;
+  rows: BoardRow[];
+}
+
+export interface LeaderboardFile {
+  overall: Ranked[];
+  boards: Board[];
+  /** Which Arena boards count towards the overall score, and how well each agrees with the tests. */
+  used: { key: BoardKey; weight: number; agreement: number; overlap: number }[];
+}
+
+export interface LibraryModel {
   id: string;
-  modelId: string;
-  title: string;
-  provider: string;
-  providerKey: string;
-  released?: string | null;
-  ultimateScore: number;
-  scoreStatus: ScoreStatus;
-  measuredScore?: number | null;
-  imputationReason?: string | null;
-  ceilingReason?: string | null;
-  floorReason?: string | null;
-  family?: string | null;
-  tags?: string[];
-  summary?: string;
-  highlights?: string[];
-  sourceUrl?: string | null;
-  access?: string | null;
-  type?: string | null;
-  benchmarkCount?: number;
+  name: string;
+  lab: string;
+  released: string | null;
+  open: boolean | null;
+  about: string | null;
+  context: number | null;
+  priceIn: number | null;
+  priceOut: number | null;
+  sees: boolean;
+  makes: "text" | "image" | "video" | "audio";
+  links: { label: string; url: string }[];
+  score: number | null;
+  rank: number | null;
+  standing: Standing | null;
+  tests: TestResult | null;
+  boards: Partial<Record<BoardKey, BoardResult>>;
+  /** Individual test results from Epoch, best effort setting per test, 0–1. */
+  results: { test: string; value: number }[];
+  /** Day this app first saw the model. */
+  seen: string;
 }
 
-export interface Company {
+export interface Lab {
   key: string;
   name: string;
-  monogram: string;
-  color: string;
-  blurb: string;
-  modelCount: number;
-  latestRelease?: string | null;
-  latestModel?: string | null;
+  about: string | null;
+  country: string | null;
+  models: number;
+  latest: { id: string; name: string; released: string } | null;
+  best: { id: string; name: string; rank: number | null; score: number } | null;
 }
 
-export interface MetaSourceStatus {
+export type NewsKind = "release" | "lab" | "press" | "research" | "talk";
+
+export interface NewsLink {
   source: string;
-  status: string;
-  models?: number;
-  note?: string;
+  title: string;
+  url: string;
+  at: string;
 }
 
-export interface Meta {
-  generatedAt: string;
-  source?: string;
-  modelCount: number;
-  measuredCount: number;
-  imputedCount: number;
-  sourceStatuses?: MetaSourceStatus[];
-  topModel?: { id: string; name: string; score: number };
-  scoring?: string;
+export interface Story {
+  id: string;
+  kind: NewsKind;
+  title: string;
+  url: string;
+  source: string;
+  at: string;
+  note: string | null;
+  lab: string | null;
+  /** Library id, for release stories. */
+  model: string | null;
+  /** Other outlets covering the same thing. */
+  also: NewsLink[];
+  /** Higher = more independent sources and attention. */
+  heat: number;
 }
+
+export interface Video {
+  id: string;
+  title: string;
+  at: string;
+  views: number | null;
+  chapters: { t: number; label: string }[];
+  /** Library ids of models named in the title or chapters. */
+  models: string[];
+}
+
+export interface SourceStatus {
+  name: string;
+  what: string;
+  url: string;
+  ok: boolean;
+  /** Last time this source answered. */
+  at: string | null;
+  note: string | null;
+}
+
+export interface StatusFile {
+  updated: string;
+  models: number;
+  ranked: number;
+  provisional: number;
+  results: number;
+  sources: SourceStatus[];
+}
+
+/** Daily snapshots of the ranking, used for the up/down arrows. */
+export type HistoryFile = Record<string, string[]>;

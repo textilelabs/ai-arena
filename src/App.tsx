@@ -1,81 +1,45 @@
-import { useEffect, useState } from "react";
-import type { ArenaData } from "./lib/data";
-import { loadData } from "./lib/data";
-import { BottomNav, type TabId } from "./components/BottomNav";
-import { FeedView } from "./views/FeedView";
-import { ArenaView } from "./views/ArenaView";
-import { ArchiveView } from "./views/ArchiveView";
-import { SettingsView } from "./views/SettingsView";
+import { TabBar } from "./components/bits";
+import { ago } from "./lib/format";
+import { useData, useRoute } from "./lib/store";
+import { About } from "./views/About";
+import { LabPage, Labs } from "./views/Labs";
+import { Leaderboard } from "./views/Leaderboard";
+import { Model } from "./views/Model";
+import { Models } from "./views/Models";
+import { News } from "./views/News";
+import { Videos } from "./views/Videos";
+
+const HOME: Record<string, string> = { model: "models", lab: "labs", about: "" };
 
 export default function App() {
-  const [tab, setTab] = useState<TabId>("arena");
-  const [data, setData] = useState<ArenaData | null>(null);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    let alive = true;
-    loadData()
-      .then((d) => alive && setData(d))
-      .catch((e) => alive && setError(String(e)));
-    return () => {
-      alive = false;
-    };
-  }, []);
+  const { data, failed, refresh } = useData();
+  const [page = "", arg = ""] = useRoute();
+  const at = page || "news";
+  const stale = data ? Date.now() - Date.parse(data.status.updated) > 5 * 3_600_000 : false;
 
   return (
     <>
-      <header className="topbar">
-        <div className="topbar-row">
-          <div className="brand">
-            <div className="brand-mark">A</div>
-            <div>
-              <div className="brand-name">AI Arena</div>
-              <div className="brand-sub">Frontier Model Tracker</div>
-            </div>
-          </div>
-          <div className="meta-pill">
-            {data
-              ? `${data.meta.modelCount} models · ${data.meta.measuredCount} measured`
-              : "loading…"}
-          </div>
-        </div>
-      </header>
-
-      <main className="app">
-        {error ? (
-          <div className="alert alert-err">
-            Couldn't load arena data: {error}. Run <code>npm run score</code> then restart.
-          </div>
-        ) : !data ? (
-          <SkeletonView />
-        ) : tab === "feed" ? (
-          <FeedView data={data} />
-        ) : tab === "arena" ? (
-          <ArenaView data={data} />
-        ) : tab === "archive" ? (
-          <ArchiveView data={data} />
-        ) : (
-          <SettingsView data={data} />
-        )}
-      </main>
-
-      <BottomNav tab={tab} onChange={setTab} />
-    </>
-  );
-}
-
-function SkeletonView() {
-  return (
-    <>
-      <h1 className="view-title">AI Arena</h1>
-      <p className="view-sub">Loading the frontier…</p>
-      <div className="card" style={{ height: 120, marginBottom: 10 }}>
-        <div className="skel" style={{ height: 14, width: "60%", marginBottom: 10 }} />
-        <div className="skel" style={{ height: 12, width: "40%" }} />
+      <div className="app">
+        <header className="top">
+          <a className="brand" href="#/news">AI Arena</a>
+          {data ? <a className={`fresh ${stale ? "stale" : ""}`} href="#/about" aria-label={`Updated ${ago(data.status.updated)}. See sources and scoring`}>Updated {ago(data.status.updated)}</a> : null}
+        </header>
+        <main>
+          {!data ? (
+            failed ? (
+              <div className="empty"><h2>Couldn't load the latest data</h2><p>Check your connection, then try again.</p><p style={{ marginTop: 16 }}><button className="btn" onClick={() => void refresh()}>Try again</button></p></div>
+            ) : <p className="empty">Loading…</p>
+          ) : at === "leaderboard" ? <Leaderboard data={data} tab={arg} />
+            : at === "models" ? <Models data={data} />
+            : at === "model" ? <Model key={arg} data={data} id={arg} />
+            : at === "labs" ? <Labs data={data} />
+            : at === "lab" ? <LabPage key={arg} data={data} id={arg} />
+            : at === "videos" ? <Videos data={data} />
+            : at === "about" ? <About data={data} refresh={() => void refresh()} />
+            : <News data={data} />}
+        </main>
       </div>
-      {[0, 1, 2, 3].map((i) => (
-        <div key={i} className="skel" style={{ height: 64, marginBottom: 8 }} />
-      ))}
+      <TabBar at={HOME[at] ?? at} />
     </>
   );
 }
