@@ -60,6 +60,9 @@ export function keyOf(raw: string): Key {
 export const plainName = (s: string) =>
   s.replace(/\s*\([^)]*\)/g, "").replace(/[\s-]+preview$/i, "").replace(/\s+/g, " ").trim() || s;
 
+/** "Muse Glimmer 1.5 INT4" is a compressed copy, not another model. */
+export const isCopy = (s: string) => /[-_ (](int|fp|nvfp|mxfp)\d+\b/i.test(s);
+
 export const slug = (s: string) =>
   s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9.]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
 
@@ -93,7 +96,7 @@ const LABS: [key: string, name: string, match: RegExp][] = [
   ["ai2", "Ai2", /^~?(allenai|ai2|allen inst)/],
   ["ai21", "AI21 Labs", /^~?ai21/],
   ["nous", "Nous Research", /^~?nous/],
-  ["inclusionai", "InclusionAI", /^~?(inclusionai|ant group|ant ling)/],
+  ["inclusionai", "InclusionAI", /^~?(inclusionai|ant[- ]?(group|ling))/],
   ["thinkingmachines", "Thinking Machines", /^~?thinking ?machines/],
   ["primeintellect", "Prime Intellect", /^~?prime-? ?intellect/],
   ["reka", "Reka AI", /^~?reka/],
@@ -117,5 +120,6 @@ export function labName(key: string, raw?: string | null): string {
   if (names.has(key)) return names.get(key)!;
   if (key === "independent") return "Independent";
   const label = (raw ?? key).split(/[,;]/)[0].trim();
-  return /[A-Z]/.test(label) ? label : label.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  if (/[A-Z]/.test(label)) return label;
+  return label.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()).replace(/\bAi\b/g, "AI");
 }

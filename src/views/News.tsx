@@ -6,8 +6,8 @@ import { ago, count, dayName, since } from "../lib/format";
 import { lastVisit, type Data } from "../lib/store";
 import type { Story } from "../types";
 
-type Filter = "top" | "release" | "lab" | "press" | "research" | "all";
-const FILTERS: [Filter, string][] = [["top", "Top stories"], ["release", "New models"], ["lab", "From the labs"], ["press", "Press"], ["research", "Research"], ["all", "Everything"]];
+type Filter = "top" | "release" | "lab" | "press" | "research" | "talk" | "all";
+const FILTERS: [Filter, string][] = [["top", "Top stories"], ["release", "New models"], ["lab", "From the labs"], ["press", "Press"], ["research", "Research"], ["talk", "Developer talk"], ["all", "Everything"]];
 const PAGE = 40;
 
 const says = (s: Story, data: Data) =>
@@ -59,7 +59,7 @@ export function News({ data }: { data: Data }) {
   }, [data]);
 
   const list = useMemo(
-    () => data.news.filter((s) => (filter === "all" ? true : filter === "top" ? s.heat >= 2 && s !== lead : s.kind === filter || (filter === "press" && s.kind === "talk"))),
+    () => data.news.filter((s) => (filter === "all" ? true : filter === "top" ? s.heat >= 2 && s !== lead : s.kind === filter)),
     [data, filter, lead],
   );
   const days: [string, Story[]][] = [];

@@ -3,7 +3,7 @@ import type { BoardKey, BoardResult, LibraryModel, TestResult } from "../../src/
 import type { ArenaBoard } from "./arena";
 import type { EpochModel } from "./epoch";
 import type { Listing, Makes } from "./catalogue";
-import { keyOf, labKey, plainName, slug } from "./names";
+import { isCopy, keyOf, labKey, plainName, slug } from "./names";
 
 export interface Entry {
   id: string;
@@ -90,8 +90,9 @@ export class Library {
   /** Carry over what earlier runs learned. Scores are always worked out afresh. */
   restore(models: LibraryModel[]) {
     for (const m of models) {
+      if (isCopy(m.name)) continue;
       const e = this.upsert(m.name, {
-        id: m.id, lab: m.lab, released: m.released, open: m.open, about: m.about, context: m.context,
+        id: m.id, lab: labKey(m.lab), labRaw: m.lab, released: m.released, open: m.open, about: m.about, context: m.context,
         priceIn: m.priceIn, priceOut: m.priceOut, sees: m.sees, makes: m.makes,
         links: m.links, seen: m.seen,
         hf: m.links.find((l) => l.label === "Hugging Face")?.url.replace("https://huggingface.co/", "") ?? null,
@@ -131,6 +132,7 @@ export class Library {
   }
 
   addEpoch(m: EpochModel) {
+    if (isCopy(m.name)) return;
     const e = this.upsert(m.name, { lab: labKey(m.org), labRaw: m.org });
     if (e.lab === "independent" && m.org) { e.lab = labKey(m.org); e.labRaw = m.org; }
     if (!e.dated) e.name = plainName(m.name); // Epoch's naming is the cleanest

@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { parseCsv, placeOnIndex } from "../lib/epoch";
 import { Library, type Entry } from "../lib/library";
 import { Mentions } from "../lib/mentions";
-import { keyOf, labKey, plainName } from "../lib/names";
+import { isCopy, keyOf, labKey, plainName } from "../lib/names";
 import { buildStories, cleanUrl, parseFeed, type Item } from "../lib/news";
 import { scoreAll } from "../lib/score";
 import { chaptersFrom } from "../lib/videos";
@@ -32,6 +32,9 @@ test("labs fold onto one name", () => {
   assert.equal(labKey("Z.ai (Zhipu AI)"), "zhipu");
   assert.equal(labKey("z-ai"), "zhipu");
   assert.equal(labKey("moonshotai"), "moonshot");
+  assert.equal(labKey("ibm-granite"), "ibm");
+  assert.equal(labKey("ant-group"), "inclusionai");
+  assert.ok(isCopy("Muse Glimmer 1.5 INT4") && !isCopy("Muse Glimmer 1.5") && !isCopy("Mistral Small 4"));
   assert.equal(plainName("Kimi K2 (Sep 2025)"), "Kimi K2");
 });
 

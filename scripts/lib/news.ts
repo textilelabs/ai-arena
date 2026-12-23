@@ -43,7 +43,7 @@ export const FEEDS: Feed[] = [
   { source: "TechCrunch", kind: "press", urls: ["https://techcrunch.com/category/artificial-intelligence/feed/"] },
   { source: "The Verge", kind: "press", urls: ["https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"] },
   { source: "MIT Technology Review", kind: "press", urls: ["https://www.technologyreview.com/topic/artificial-intelligence/feed"] },
-  { source: "VentureBeat", kind: "press", urls: ["https://venturebeat.com/category/ai/feed/"] },
+  { source: "VentureBeat", kind: "press", urls: ["https://venturebeat.com/category/ai/feed/", "https://venturebeat.com/feed/"], filter: true },
   { source: "Simon Willison", kind: "press", urls: ["https://simonwillison.net/atom/entries/"], filter: true },
 ];
 export const PAPERS = "Hugging Face papers";
@@ -245,7 +245,9 @@ export function buildStories(items: Item[], entries: Entry[], mentions: Mentions
             also.push({ source: x.source, title: x.title, url: x.url, at: x.at });
       const outlets = new Set([lead.source, ...also.map((x) => x.source)]).size;
       const points = Math.max(...g.map((x) => x.points));
-      const heat = outlets + Math.min(3, points / 200) + (lead.kind === "release" ? 1 : 0) + (lead.kind === "lab" || also.some((x) => KIND.get(x.source)?.kind === "lab") ? 0.5 : 0);
+      // A busy forum thread is only a top story once someone else reports it too.
+      const buzz = lead.kind === "talk" ? 0 : Math.min(3, points / 200);
+      const heat = outlets + buzz + (lead.kind === "release" ? 1 : 0) + (lead.kind === "lab" || also.some((x) => KIND.get(x.source)?.kind === "lab") ? 0.5 : 0);
       return {
         id: lead.model ? `m-${lead.model}` : `s-${hash(lead.url)}`,
         kind: lead.kind, title: lead.title, url: lead.url, source: lead.source, at: lead.at, note: lead.note ?? others.find((x) => x.note)?.note ?? null,
