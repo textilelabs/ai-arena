@@ -43,7 +43,6 @@ export const FEEDS: Feed[] = [
   { source: "TechCrunch", kind: "press", urls: ["https://techcrunch.com/category/artificial-intelligence/feed/"] },
   { source: "The Verge", kind: "press", urls: ["https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"] },
   { source: "MIT Technology Review", kind: "press", urls: ["https://www.technologyreview.com/topic/artificial-intelligence/feed"] },
-  { source: "VentureBeat", kind: "press", urls: ["https://venturebeat.com/category/ai/feed/", "https://venturebeat.com/feed/"], filter: true },
   { source: "Simon Willison", kind: "press", urls: ["https://simonwillison.net/atom/entries/"], filter: true },
 ];
 export const PAPERS = "Hugging Face papers";
