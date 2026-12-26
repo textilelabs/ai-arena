@@ -1,0 +1,17 @@
+{
+  "name": "AI Arena",
+  "short_name": "AI Arena",
+  "description": "New AI models, news, benchmarks and rankings in one place, updated every hour.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf1f3",
+  "theme_color": "#edf1f3",
+  "lang": "en-GB",
+  "categories": ["news", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
